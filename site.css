@@ -2,6 +2,8 @@
 /* Hallmark · dismissed F26 · article headlines wrap at Roar's own wording, balanced, and a short last word is the headline as published */
 /* Hallmark · waive 49b · the featured essay title wraps at 320px · Dennis the dentist was never real is an essay headline, so it wraps like one */
 /* Hallmark · waive 38iii · the word New inside a writing headline · New marks a Roar article from the last three weeks, a status the nightly refresh sets */
+@font-face{font-family:"Newsreader";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/newsreader.woff2) format("woff2")}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/archivo.woff2) format("woff2")}
 :root{
  color-scheme:light dark;
  --paper:light-dark(#ffffff,#0e1a33);
