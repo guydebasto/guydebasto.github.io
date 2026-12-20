@@ -4,14 +4,15 @@
 /* Hallmark · waive 38iii · the word New inside a writing headline · New marks a Roar article from the last three weeks, a status the nightly refresh sets */
 :root{
  color-scheme:light dark;
- --paper:light-dark(#f5f1e8,#14161c);
- --ink:light-dark(#0e1a33,#ece7dc);
- --soft:light-dark(#545a66,#a8a397);
- --rule:light-dark(#d9d2c3,#2d313a);
+ --paper:light-dark(#ffffff,#0e1a33);
+ --ink:light-dark(#0e1a33,#eef1f6);
+ --soft:light-dark(#4f5a6b,#aab4c4);
+ --rule:light-dark(#e1e4ea,#26345a);
  --link:light-dark(#17603b,#7fd2a2);
  --g:#1f8a52;--b:#2b47a8;
- --select:light-dark(#cfe6d8,#1d4a33);
+ --select:light-dark(#d4ecdf,#1d4a33);
  --serif:"Newsreader",ui-serif,Georgia,serif;
+ --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;overflow-x:clip}
@@ -42,7 +43,7 @@ p{margin:0 0 16px;text-wrap:pretty}
 .portrait{display:block;width:min(100%,440px);height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 38%;margin:0 auto}
 .name{font:600 clamp(52px,8.4vw,92px)/.98 var(--serif);letter-spacing:-.015em;margin:clamp(28px,4vw,40px) 0 0}
 .tie{width:132px;height:12px;margin:24px auto 0;background:repeating-linear-gradient(-55deg,var(--g) 0 8px,var(--b) 8px 16px)}
-.tagline{font-style:italic;font-size:clamp(20px,2.2vw,24px);margin:16px 0 0}
+.tagline{font-weight:500;font-size:clamp(22px,2.4vw,26px);line-height:1.25;margin:16px 0 0}
 .intro{max-width:31em;margin:20px auto 0;color:var(--ink)}
 .intro small{display:block;margin-top:8px;font-size:16px;color:var(--soft)}
 .go{margin:24px 0 0;display:flex;justify-content:center;flex-wrap:wrap;gap:12px 28px;font-size:16px}
@@ -62,7 +63,7 @@ p{margin:0 0 16px;text-wrap:pretty}
 .writing li>a:hover h3{text-decoration:underline;text-decoration-color:var(--g);text-decoration-thickness:2px;text-underline-offset:4px}
 .writing .sum{margin:8px 0 0;font-size:16px;color:var(--soft)}
 .writing .meta{display:block;margin-top:8px;font-size:16px;color:var(--soft)}
-.new{font:italic 400 16px var(--serif);color:var(--link);margin-right:8px}
+.new{font:600 14px var(--sans);color:var(--link);margin-right:8px;vertical-align:2px}
 .new::after{content:" ·"}
 .thumb{display:none}
 .more{margin:24px 0 0}
@@ -71,7 +72,7 @@ p{margin:0 0 16px;text-wrap:pretty}
 .work{margin:8px 0 0}
 .work dt{font-weight:600;font-size:20px;margin-top:16px}
 .work dd{margin:4px 0 0;color:var(--soft)}
-.work em{color:var(--ink)}
+.work em{font:500 15px var(--sans);font-style:normal;color:var(--link);margin-left:4px}
 .roles,.motions{list-style:none;margin:0;padding:0}
 .roles li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:16px 0;border-top:1px solid var(--rule)}
 .roles li:last-child{border-bottom:1px solid var(--rule)}
@@ -87,11 +88,11 @@ p{margin:0 0 16px;text-wrap:pretty}
 /* about */
 .about figure{margin:0 0 24px}
 .about img{display:block;width:100%;height:auto}
-.about figcaption{font-size:16px;color:var(--soft);font-style:italic;margin-top:8px}
+.about figcaption{font:400 15px/1.5 var(--sans);color:var(--soft);margin-top:8px}
 
 /* contact */
 .mail{font-size:clamp(24px,3vw,32px);font-weight:500;margin:24px 0 16px;overflow-wrap:anywhere}
-.copy{font:400 16px var(--serif);color:var(--soft);background:none;border:0;border-bottom:1px solid currentColor;padding:12px 0 4px;margin-left:12px;cursor:pointer;vertical-align:middle;min-height:44px;line-height:1}
+.copy{font:500 15px var(--sans);color:var(--soft);background:none;border:0;border-bottom:1px solid currentColor;padding:12px 0 4px;margin-left:12px;cursor:pointer;vertical-align:middle;min-height:44px;line-height:1}
 .copy:hover{color:var(--ink)}
 .small{font-size:16px;color:var(--soft)}
 
@@ -124,7 +125,7 @@ footer{max-width:680px;margin:clamp(80px,11vw,130px) auto 0;padding:24px max(5vw
 ol.arch{list-style:none;margin:0;padding:0}
 .arch li{border-top:1px solid var(--rule)}
 .arch a{display:block;padding:16px 0;color:var(--ink);text-decoration:none}
-.arch .sec{font-style:italic}
+.arch .sec{color:var(--ink)}
 .arch h3{font:500 20px/1.35 var(--serif);margin:2px 0 0;text-wrap:balance}
 .arch a:hover h3{text-decoration:underline;text-decoration-color:var(--g)}
 .arch .meta{display:block;font-size:16px;color:var(--soft);margin-top:2px}
@@ -150,3 +151,15 @@ h2{text-wrap:balance}
 .feat h3 a,.essays h3 a{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:repeating-linear-gradient(90deg,var(--g) 0 8px,var(--b) 8px 16px) 0 100%/0 2px no-repeat;padding-bottom:2px}
 .feat h3 a:hover,.essays h3 a:hover,.feat h3 a:focus-visible,.essays h3 a:focus-visible{text-decoration:none;background-size:100% 2px}
 .top.home{justify-content:flex-end}
+
+/* interface text in Archivo, reading text in Newsreader */
+.top,.intro small,.go,.feat .fmeta,.writing .meta,.roles .d,.motions span,.small,footer,.count,.filters,.arch .meta,.essays .meta{font-family:var(--sans)}
+.top nav,.go{font-size:16px;font-weight:500}
+.intro small,.feat .fmeta,.writing .meta,.roles .d,.motions span,.small,footer,.count,.arch .meta,.essays .meta{font-size:15px}
+.filters{font-size:15px;font-weight:500}
+/* the hero reads left on phones too */
+.hero{text-align:left}
+.hero .tie{margin-left:0}
+.hero .intro{margin-left:0}
+.hero .go{justify-content:flex-start}
+.hero .portrait{margin-left:0}
