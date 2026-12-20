@@ -11,7 +11,6 @@
  --g:#1f8a52;--b:#2b47a8;
  --select:light-dark(#cfe6d8,#1d4a33);
  --serif:"Newsreader",ui-serif,Georgia,serif;
- --display:"Archivo Black",Impact,sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;overflow-x:clip}
@@ -40,7 +39,7 @@ p{margin:0 0 16px;text-wrap:pretty}
 /* hero: the one loud moment */
 .hero{text-align:center;padding-top:clamp(24px,5vw,56px)!important}
 .portrait{display:block;width:min(100%,440px);height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 38%;margin:0 auto}
-.name{font:400 clamp(44px,8vw,84px)/.92 var(--display);text-transform:uppercase;letter-spacing:-.02em;margin:clamp(28px,4vw,40px) 0 0}
+.name{font:600 clamp(52px,8.4vw,92px)/.98 var(--serif);letter-spacing:-.015em;margin:clamp(28px,4vw,40px) 0 0}
 .tie{width:132px;height:12px;margin:24px auto 0;background:repeating-linear-gradient(-55deg,var(--g) 0 8px,var(--b) 8px 16px)}
 .tagline{font-style:italic;font-size:clamp(20px,2.2vw,24px);margin:16px 0 0}
 .intro{max-width:31em;margin:20px auto 0;color:var(--ink)}
@@ -107,7 +106,7 @@ footer{max-width:680px;margin:clamp(80px,11vw,130px) auto 0;padding:24px max(5vw
 
 /* writing archive page */
 .page-head{max-width:680px;margin:0 auto;padding:clamp(24px,5vw,56px) max(5vw,20px) 0}
-.page-head h1{font:400 clamp(44px,8vw,80px)/.92 var(--display);text-transform:uppercase;letter-spacing:-.02em;margin:0}
+.page-head h1{font:600 clamp(52px,8vw,88px)/.98 var(--serif);letter-spacing:-.015em;margin:0}
 .page-head p{margin:20px 0 0}
 .essays{list-style:none;margin:0;padding:0}
 .essays li{padding:16px 0;border-top:1px solid var(--rule)}
