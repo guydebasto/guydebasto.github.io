@@ -1,4 +1,5 @@
 /* Hallmark · checked: 2026-12-20 · genre: editorial · nav: wordmark left, three text links right, no button · footer: one line, copyright and tagline · signature: the tie stripe under the name · built: the project · redesign: polish */
+/* Hallmark · dismissed F26 · article headlines wrap at Roar's own wording, balanced, and a short last word is the headline as published */
 /* Hallmark · waive 49b · the featured essay title wraps at 320px · Dennis the dentist was never real is an essay headline, so it wraps like one */
 /* Hallmark · waive 38iii · the word New inside a writing headline · New marks a Roar article from the last three weeks, a status the nightly refresh sets */
 :root{
@@ -111,20 +112,20 @@ footer{max-width:680px;margin:clamp(80px,11vw,130px) auto 0;padding:24px max(5vw
 .essays{list-style:none;margin:0;padding:0}
 .essays li{padding:16px 0;border-top:1px solid var(--rule)}
 .essays li:last-child{border-bottom:1px solid var(--rule)}
-.essays h3{font:500 24px/1.2 var(--serif);margin:0}
+.essays h3{font:500 24px/1.2 var(--serif);margin:0;text-wrap:balance}
 .essays h3 a{color:var(--ink);text-decoration:none}
 .essays h3 a:hover{text-decoration:underline;text-decoration-color:var(--g)}
 .essays p{margin:8px 0 0;font-size:16px;color:var(--soft)}
 .essays .meta{display:block;margin-top:8px;font-size:16px;color:var(--soft)}
 .filters{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 8px;font-size:16px}
-.filters button{font:inherit;background:none;border:0;padding:8px 0;color:var(--soft);cursor:pointer;min-height:32px}
+.filters button{font:inherit;background:none;border:0;padding:8px 0;color:var(--soft);cursor:pointer;min-height:44px}
 .filters button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--g);text-decoration-thickness:2px;text-underline-offset:4px}
 .count{font-size:16px;color:var(--soft);margin:4px 0 8px}
 ol.arch{list-style:none;margin:0;padding:0}
 .arch li{border-top:1px solid var(--rule)}
 .arch a{display:block;padding:16px 0;color:var(--ink);text-decoration:none}
-.arch .sec{display:block;font-size:16px;font-style:italic;color:var(--link)}
-.arch h3{font:500 20px/1.35 var(--serif);margin:2px 0 0}
+.arch .sec{font-style:italic}
+.arch h3{font:500 20px/1.35 var(--serif);margin:2px 0 0;text-wrap:balance}
 .arch a:hover h3{text-decoration:underline;text-decoration-color:var(--g)}
 .arch .meta{display:block;font-size:16px;color:var(--soft);margin-top:2px}
 .lead{color:var(--soft)}
@@ -142,3 +143,9 @@ h2{text-wrap:balance}
  .hero .intro{margin-left:0}
  .hero .go{justify-content:flex-start}
 }
+
+/* the tie, carried through: titles and nav links take the stripe as their underline on hover */
+.top nav a{display:inline-flex;align-items:center;min-height:44px;padding:0}
+.top nav a:hover,.top nav a[aria-current]{text-decoration:none;background:repeating-linear-gradient(90deg,var(--g) 0 8px,var(--b) 8px 16px) 0 calc(100% - 8px)/100% 2px no-repeat}
+.feat h3 a,.essays h3 a{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:repeating-linear-gradient(90deg,var(--g) 0 8px,var(--b) 8px 16px) 0 100%/0 2px no-repeat;padding-bottom:2px}
+.feat h3 a:hover,.essays h3 a:hover,.feat h3 a:focus-visible,.essays h3 a:focus-visible{text-decoration:none;background-size:100% 2px}
