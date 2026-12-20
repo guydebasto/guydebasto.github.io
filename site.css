@@ -178,3 +178,15 @@ footer{max-width:760px}
  .hero .name{font-size:clamp(52px,6vw,76px)}
 }
 footer{width:min(760px,calc(100% - 40px));padding-left:0;padding-right:0}
+.tl{list-style:none;margin:0;padding:0}
+.tl>li{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:24px;position:relative}
+.tl>li::before{content:"";position:absolute;left:84px;top:0;bottom:0;width:2px;background:var(--rule)}
+.tl .y{font:600 17px var(--sans);padding-top:14px;text-align:right}
+.tl ul{list-style:none;margin:0;padding:0 0 12px 24px}
+.tl ul li{padding:14px 0;border-bottom:1px solid var(--rule)}
+.tl ul li:last-child{border-bottom:0}
+.tl b{display:block;font-weight:600}
+.tl b a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px}
+.tl .n{display:block;color:var(--soft);font-size:17px}
+.tl>li:first-child .y::after{content:""}
+@media(max-width:600px){.tl>li{grid-template-columns:44px minmax(0,1fr);column-gap:12px}.tl>li::before{left:56px}.tl ul{padding-left:16px}}
