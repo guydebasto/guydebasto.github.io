@@ -190,3 +190,11 @@ footer{width:min(760px,calc(100% - 40px));padding-left:0;padding-right:0}
 .tl .n{display:block;color:var(--soft);font-size:17px}
 .tl>li:first-child .y::after{content:""}
 @media(max-width:600px){.tl>li{grid-template-columns:44px minmax(0,1fr);column-gap:12px}.tl>li::before{left:56px}.tl ul{padding-left:16px}}
+.tl .mi{display:inline-block;margin-top:6px;font:500 15px var(--sans);color:var(--link);min-height:28px}
+/* one gentle fade on arrival, opening screen only */
+@media(prefers-reduced-motion:no-preference){
+ .hero .portrait{animation:arrive .7s ease-out both}
+ .hero .name,.hero .tie,.hero .tagline{animation:arrive .7s .08s ease-out both}
+ .hero .intro,.hero .go{animation:arrive .7s .16s ease-out both}
+}
+@keyframes arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
