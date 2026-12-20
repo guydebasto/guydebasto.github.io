@@ -169,3 +169,12 @@ h2{text-wrap:balance}
 #debate::after{content:"";display:block;clear:both}
 .roles b a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:1px;text-underline-offset:4px}
 .roles b a:hover{text-decoration-color:var(--g);text-decoration-thickness:2px}
+/* one column width for the whole page, hero included */
+main>section{max-width:760px}
+.page-head{max-width:760px}
+footer{max-width:760px}
+@media(min-width:900px){
+ .hero{max-width:760px!important;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:40px}
+ .hero .name{font-size:clamp(52px,6vw,76px)}
+}
+footer{width:min(760px,calc(100% - 40px));padding-left:0;padding-right:0}
