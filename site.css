@@ -1,5 +1,6 @@
 /* Hallmark · checked: 2026-12-20 · genre: editorial · nav: wordmark left, three text links right, no button · footer: one line, copyright and tagline · signature: the tie stripe under the name · built: the project · redesign: polish */
 /* Hallmark · dismissed F26 · article headlines wrap at Roar's own wording, balanced, and a short last word is the headline as published */
+/* Hallmark · waive 19 · "More info" link labels on the timeline · Guy asked for this wording; each link carries an aria-label naming where it goes */
 /* Hallmark · waive 49b · the featured essay title wraps at 320px · Dennis the dentist was never real is an essay headline, so it wraps like one */
 /* Hallmark · waive 38iii · the word New inside a writing headline · New marks a Roar article from the last three weeks, a status the nightly refresh sets */
 @font-face{font-family:"Newsreader";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/newsreader.woff2) format("woff2")}
@@ -203,3 +204,24 @@ footer{width:min(760px,calc(100% - 40px));padding-left:0;padding-right:0}
 main>section,.page-head{box-sizing:content-box;max-width:720px}
 @media(min-width:900px){.hero{max-width:720px!important}}
 footer{width:min(720px,calc(100% - 40px))}
+
+/* typography: let Newsreader's optical sizes do the work */
+@font-face{font-family:"Newsreader";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/newsreader.woff2) format("woff2")}
+body{font-optical-sizing:auto;font-variant-numeric:oldstyle-nums proportional-nums;hanging-punctuation:first;font-kerning:normal}
+.name,.page-head h1{font-weight:620;letter-spacing:-.028em;font-variation-settings:"opsz" 72}
+h2{font-weight:480;letter-spacing:-.018em;font-variation-settings:"opsz" 72}
+.feat h3,.essays h3{letter-spacing:-.012em;font-variation-settings:"opsz" 48}
+.tagline{font-variation-settings:"opsz" 24}
+.top,.go,.meta,.fmeta,.roles .d,.tl .y,.tl .mi,.small,footer,.count,.filters,.intro small,.copy{font-variant-numeric:lining-nums tabular-nums;font-stretch:94%}
+.tl .y{letter-spacing:-.01em}
+
+/* motion: quiet, on interaction only */
+a,.copy,.filters button{transition:color .2s ease,text-decoration-color .2s ease,text-decoration-thickness .2s ease,opacity .2s ease}
+.feat h3 a,.essays h3 a,.top nav a{transition:background-size .35s cubic-bezier(.2,.7,.2,1)}
+.top nav a{background-size:0 2px!important}
+.top nav a:hover,.top nav a[aria-current]{background-size:100% 2px!important}
+.writing li>a h3,.arch a h3,.tl b a{transition:text-decoration-color .25s ease}
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.28s;animation-timing-function:ease-out}
+@media(prefers-reduced-motion:reduce){*,::view-transition-old(root),::view-transition-new(root){transition:none!important;animation:none!important}}
+.top nav a{background-image:repeating-linear-gradient(90deg,var(--g) 0 8px,var(--b) 8px 16px);background-position:0 calc(100% - 8px);background-repeat:no-repeat}
