@@ -192,13 +192,6 @@ footer{width:min(760px,calc(100% - 40px));padding-left:0;padding-right:0}
 .tl>li:first-child .y::after{content:""}
 @media(max-width:600px){.tl>li{grid-template-columns:44px minmax(0,1fr);column-gap:12px}.tl>li::before{left:56px}.tl ul{padding-left:16px}}
 .tl .mi{display:inline-block;margin-top:6px;font:500 15px var(--sans);color:var(--link);min-height:28px}
-/* one gentle fade on arrival, opening screen only */
-@media(prefers-reduced-motion:no-preference){
- .hero .portrait{animation:arrive .7s ease-out both}
- .hero .name,.hero .tie,.hero .tagline{animation:arrive .7s .08s ease-out both}
- .hero .intro,.hero .go{animation:arrive .7s .16s ease-out both}
-}
-@keyframes arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:44px}}
 /* column measured by its text, not its padding */
 main>section,.page-head{box-sizing:content-box;max-width:720px}
@@ -206,7 +199,6 @@ main>section,.page-head{box-sizing:content-box;max-width:720px}
 footer{width:min(720px,calc(100% - 40px))}
 
 /* typography: let Newsreader's optical sizes do the work */
-@font-face{font-family:"Newsreader";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/newsreader.woff2) format("woff2")}
 body{font-optical-sizing:auto;font-variant-numeric:oldstyle-nums proportional-nums;hanging-punctuation:first;font-kerning:normal}
 .name,.page-head h1{font-weight:620;letter-spacing:-.028em;font-variation-settings:"opsz" 72}
 h2{font-weight:480;letter-spacing:-.018em;font-variation-settings:"opsz" 72}
@@ -225,3 +217,11 @@ a,.copy,.filters button{transition:color .2s ease,text-decoration-color .2s ease
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.28s;animation-timing-function:ease-out}
 @media(prefers-reduced-motion:reduce){*,::view-transition-old(root),::view-transition-new(root){transition:none!important;animation:none!important}}
 .top nav a{background-image:repeating-linear-gradient(90deg,var(--g) 0 8px,var(--b) 8px 16px);background-position:0 calc(100% - 8px);background-repeat:no-repeat}
+/* arrival: one short, simple fade of the opening screen, no movement */
+@media(prefers-reduced-motion:no-preference){.hero{animation:arrive .35s ease-out both}}
+@keyframes arrive{from{opacity:0}to{opacity:1}}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
+/* bigger photo: a slightly wider column and more of it for the portrait */
+main>section,.page-head{max-width:760px}
+footer{width:min(760px,calc(100% - 40px))}
+@media(min-width:900px){.hero{max-width:760px!important;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:40px}.hero .name{font-size:clamp(52px,5.6vw,72px)}}
