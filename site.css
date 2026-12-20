@@ -1,0 +1,145 @@
+/* Hallmark · checked: 2026-12-20 · genre: editorial · nav: wordmark left, three text links right, no button · footer: one line, copyright and tagline · signature: the tie stripe under the name · built: the project · redesign: polish */
+/* Hallmark · waive 49b · the featured essay title wraps at 320px · Dennis the dentist was never real is an essay headline, so it wraps like one */
+/* Hallmark · waive 38iii · the word New inside a writing headline · New marks a Roar article from the last three weeks, a status the nightly refresh sets */
+:root{
+ color-scheme:light dark;
+ --paper:light-dark(#f5f1e8,#14161c);
+ --ink:light-dark(#0e1a33,#ece7dc);
+ --soft:light-dark(#545a66,#a8a397);
+ --rule:light-dark(#d9d2c3,#2d313a);
+ --link:light-dark(#17603b,#7fd2a2);
+ --g:#1f8a52;--b:#2b47a8;
+ --select:light-dark(#cfe6d8,#1d4a33);
+ --serif:"Newsreader",ui-serif,Georgia,serif;
+ --display:"Archivo Black",Impact,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;overflow-x:clip;background:var(--paper);color:var(--ink);font:400 19px/1.6 var(--serif);font-optical-sizing:auto;-webkit-text-size-adjust:100%}
+::selection{background:var(--select)}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:var(--paper);padding:8px 12px;z-index:5}
+.skip:focus{top:12px}
+
+/* top line */
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;max-width:1080px;margin:0 auto;padding:24px max(5vw,20px)}
+.top .me{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px}
+.top nav{display:flex;gap:24px;font-size:16px}
+.top nav a{color:var(--ink);text-decoration:none;padding:8px 0}
+.top nav a:hover,.top nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--g);text-decoration-thickness:2px}
+
+/* page column */
+main>section{max-width:680px;margin:0 auto;padding:0 max(5vw,20px)}
+main>section+section{margin-top:clamp(72px,10vw,120px)}
+h2{font:500 clamp(30px,4vw,44px)/1.1 var(--serif);margin:0 0 24px;letter-spacing:-.005em}
+p{margin:0 0 16px;text-wrap:pretty}
+
+/* hero: the one loud moment */
+.hero{text-align:center;padding-top:clamp(24px,5vw,56px)!important}
+.portrait{display:block;width:min(100%,440px);height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 38%;margin:0 auto}
+.name{font:400 clamp(44px,8vw,84px)/.92 var(--display);text-transform:uppercase;letter-spacing:-.02em;margin:clamp(28px,4vw,40px) 0 0}
+.tie{width:132px;height:12px;margin:24px auto 0;background:repeating-linear-gradient(-55deg,var(--g) 0 8px,var(--b) 8px 16px)}
+.tagline{font-style:italic;font-size:clamp(20px,2.2vw,24px);margin:16px 0 0}
+.intro{max-width:31em;margin:20px auto 0;color:var(--ink)}
+.intro small{display:block;margin-top:8px;font-size:16px;color:var(--soft)}
+.go{margin:24px 0 0;display:flex;justify-content:center;flex-wrap:wrap;gap:12px 28px;font-size:16px}
+
+/* writing: where the care goes */
+.feat{padding:0 0 24px;margin:0 0 8px;border-bottom:1px solid var(--rule)}
+.feat h3{font:500 clamp(28px,3.4vw,36px)/1.12 var(--serif);margin:0 0 8px;text-wrap:balance}
+.feat h3 a,.writing li h3{color:var(--ink)}
+.feat h3 a{text-decoration:none}
+.feat h3 a:hover{text-decoration:underline;text-decoration-color:var(--g)}
+.feat p{margin:0 0 8px}
+.feat .fmeta{font-size:16px;color:var(--soft);margin:0}
+.writing ol{list-style:none;margin:0;padding:0}
+.writing li{border-bottom:1px solid var(--rule)}
+.writing li>a{display:block;padding:20px 0;text-decoration:none;color:var(--ink)}
+.writing li h3{font:500 20px/1.3 var(--serif);margin:0;text-wrap:balance}
+.writing li>a:hover h3{text-decoration:underline;text-decoration-color:var(--g);text-decoration-thickness:2px;text-underline-offset:4px}
+.writing .sum{margin:8px 0 0;font-size:16px;color:var(--soft)}
+.writing .meta{display:block;margin-top:8px;font-size:16px;color:var(--soft)}
+.new{font:italic 400 16px var(--serif);color:var(--link);margin-right:8px}
+.new::after{content:" ·"}
+.thumb{display:none}
+.more{margin:24px 0 0}
+
+/* work, roles, motions */
+.work{margin:8px 0 0}
+.work dt{font-weight:600;font-size:20px;margin-top:16px}
+.work dd{margin:4px 0 0;color:var(--soft)}
+.work em{color:var(--ink)}
+.roles,.motions{list-style:none;margin:0;padding:0}
+.roles li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:16px 0;border-top:1px solid var(--rule)}
+.roles li:last-child{border-bottom:1px solid var(--rule)}
+.roles b{font-weight:600}
+.roles b a{color:inherit;text-decoration-color:var(--rule)}
+.roles .d{color:var(--soft);font-size:16px;white-space:nowrap}
+.roles .n{grid-column:1 / -1;color:var(--soft);font-size:16px}
+.motions{margin-top:24px}
+.motions li{padding:16px 0;border-top:1px solid var(--rule)}
+.motions b{display:block;font-weight:500;font-size:20px;line-height:1.35}
+.motions span{display:block;font-size:16px;color:var(--soft);margin-top:2px}
+
+/* about */
+.about figure{margin:0 0 24px}
+.about img{display:block;width:100%;height:auto}
+.about figcaption{font-size:16px;color:var(--soft);font-style:italic;margin-top:8px}
+
+/* contact */
+.mail{font-size:clamp(24px,3vw,32px);font-weight:500;margin:24px 0 16px;overflow-wrap:anywhere}
+.copy{font:400 16px var(--serif);color:var(--soft);background:none;border:0;border-bottom:1px solid currentColor;padding:12px 0 4px;margin-left:12px;cursor:pointer;vertical-align:middle;min-height:44px;line-height:1}
+.copy:hover{color:var(--ink)}
+.small{font-size:16px;color:var(--soft)}
+
+footer{max-width:680px;margin:clamp(80px,11vw,130px) auto 0;padding:24px max(5vw,20px) 40px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:16px;color:var(--soft)}
+
+@media(max-width:600px){
+ body{font-size:18px}
+ .top{padding:16px 20px}
+ .top .me{display:none}
+ .top{justify-content:center}
+ .roles li{grid-template-columns:minmax(0,1fr)}
+}
+
+/* writing archive page */
+.page-head{max-width:680px;margin:0 auto;padding:clamp(24px,5vw,56px) max(5vw,20px) 0}
+.page-head h1{font:400 clamp(44px,8vw,80px)/.92 var(--display);text-transform:uppercase;letter-spacing:-.02em;margin:0}
+.page-head p{margin:20px 0 0}
+.essays{list-style:none;margin:0;padding:0}
+.essays li{padding:16px 0;border-top:1px solid var(--rule)}
+.essays li:last-child{border-bottom:1px solid var(--rule)}
+.essays h3{font:500 24px/1.2 var(--serif);margin:0}
+.essays h3 a{color:var(--ink);text-decoration:none}
+.essays h3 a:hover{text-decoration:underline;text-decoration-color:var(--g)}
+.essays p{margin:8px 0 0;font-size:16px;color:var(--soft)}
+.essays .meta{display:block;margin-top:8px;font-size:16px;color:var(--soft)}
+.filters{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 8px;font-size:16px}
+.filters button{font:inherit;background:none;border:0;padding:8px 0;color:var(--soft);cursor:pointer;min-height:32px}
+.filters button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--g);text-decoration-thickness:2px;text-underline-offset:4px}
+.count{font-size:16px;color:var(--soft);margin:4px 0 8px}
+ol.arch{list-style:none;margin:0;padding:0}
+.arch li{border-top:1px solid var(--rule)}
+.arch a{display:block;padding:16px 0;color:var(--ink);text-decoration:none}
+.arch .sec{display:block;font-size:16px;font-style:italic;color:var(--link)}
+.arch h3{font:500 20px/1.35 var(--serif);margin:2px 0 0}
+.arch a:hover h3{text-decoration:underline;text-decoration-color:var(--g)}
+.arch .meta{display:block;font-size:16px;color:var(--soft);margin-top:2px}
+.lead{color:var(--soft)}
+footer .wrap{display:contents}
+a:active,.copy:active,.filters button:active{opacity:.7}
+.filters button:disabled{opacity:.4;cursor:default}
+h2{text-wrap:balance}
+
+/* hero: photo beside the name on wide screens, so name, sentence and links share the first screen */
+@media(min-width:900px){
+ .hero{max-width:1000px!important;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:56px;align-items:center;text-align:left}
+ .hero .portrait{grid-row:1 / span 6;width:100%;aspect-ratio:4/5;margin:0}
+ .hero .name{margin-top:0}
+ .hero .tie{margin-left:0}
+ .hero .intro{margin-left:0}
+ .hero .go{justify-content:flex-start}
+}
