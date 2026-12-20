@@ -198,3 +198,8 @@ footer{width:min(760px,calc(100% - 40px));padding-left:0;padding-right:0}
  .hero .intro,.hero .go{animation:arrive .7s .16s ease-out both}
 }
 @keyframes arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:44px}}
+/* column measured by its text, not its padding */
+main>section,.page-head{box-sizing:content-box;max-width:720px}
+@media(min-width:900px){.hero{max-width:720px!important}}
+footer{width:min(720px,calc(100% - 40px))}
