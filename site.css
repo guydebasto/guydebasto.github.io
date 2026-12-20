@@ -163,3 +163,5 @@ h2{text-wrap:balance}
 .hero .intro{margin-left:0}
 .hero .go{justify-content:flex-start}
 .hero .portrait{margin-left:0}
+.side{float:right;width:min(40%,220px);height:auto;margin:4px 0 16px 28px}
+#debate::after{content:"";display:block;clear:both}
