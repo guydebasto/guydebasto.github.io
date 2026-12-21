@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Writing | Guy de Basto</title>
-<meta name="description" content="Everything Guy de Basto has written: essays for Woolf and 33 articles for Roar News, King's College London's student paper.">
+<meta name="description" content="Everything Guy de Basto has written: essays for Woolf and 32 articles for Roar News, King's College London's student paper.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3Cpattern id='s' width='16' height='16' patternUnits='userSpaceOnUse' patternTransform='rotate(35)'%3E%3Crect width='8' height='16' fill='%231f8a52'/%3E%3Crect x='8' width='8' height='16' fill='%232b47a8'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='64' height='64' fill='url(%23s)'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
@@ -19,7 +19,7 @@
 <div class="page-head">
  <h1>Writing</h1>
  <div class="tie" style="margin:20px 0 0" aria-hidden="true"></div>
- <p>Everything I’ve written: essays for Woolf, and 33 articles for Roar News, King’s College London’s student paper. The FPL advice is used at your own risk.</p>
+ <p>Everything I’ve written: essays for Woolf, and 32 articles for Roar News, King’s College London’s student paper. The FPL advice is used at your own risk.</p>
 </div>
 
 <main id="top">
@@ -57,7 +57,6 @@
    <li data-topic="news"><a href="https://roarnews.co.uk/2026/kings-performed-seventh-highest-number-of-animal-tests-among-research-institutions/"><h3>King’s performed seventh-highest number of animal tests among research institutions</h3><span class="meta"><span class="sec">News</span>, <time datetime="2026-07-30">30 July 2026</time></span></a></li>
    <li data-topic="societies"><a href="https://roarnews.co.uk/2026/kclsu-expected-to-abolish-liberation-networks-and-create-new-equality-officer/"><h3>KCLSU expected to abolish liberation networks and create new equality officer</h3><span class="meta"><span class="sec">KCLSU and societies</span>, <time datetime="2026-07-25">25 July 2026</time><br>with Isabella Steiner</span></a></li>
    <li data-topic="news"><a href="https://roarnews.co.uk/2026/children-as-young-as-11-could-receive-puberty-blockers-under-kings-trial/"><h3>Children as young as 11 could receive puberty blockers under King’s trial</h3><span class="meta"><span class="sec">News</span>, <time datetime="2026-07-18">18 July 2026</time><br>with Mustafa Dassu</span></a></li>
-   <li data-topic="comment"><a href="https://roarnews.co.uk/2026/make-rapists-think-twice-enough-and-their-mission/"><h3>Make rapists think twice: Enough and their mission</h3><span class="meta"><span class="sec">Features</span>, <time datetime="2026-07-12">12 July 2026</time></span></a></li>
    <li data-topic="societies"><a href="https://roarnews.co.uk/2026/kings-tops-uk-university-list-for-pro-palestine-student-crackdowns-says-report/"><h3>King’s tops UK university list for pro-Palestine student crackdowns, says report</h3><span class="meta"><span class="sec">KCLSU and societies</span>, <time datetime="2026-07-10">10 July 2026</time><br>with Mustafa Dassu</span></a></li>
    <li data-topic="sport"><a href="https://roarnews.co.uk/2026/eleven-metres-of-absolute-truth-why-the-penalty-kick-is-the-ultimate-test-of-character/"><h3>Eleven metres of absolute truth: why the penalty kick is the ultimate test of character</h3><span class="meta"><span class="sec">Sport</span>, <time datetime="2026-07-06">6 July 2026</time></span></a></li>
    <li data-topic="sport"><a href="https://roarnews.co.uk/2026/world-cup-2026-group-l-homecoming/"><h3>World Cup 2026: Group L: homecoming</h3><span class="meta"><span class="sec">Sport</span>, <time datetime="2026-07-04">4 July 2026</time></span></a></li>
@@ -86,7 +85,8 @@
  const fb=[...document.querySelectorAll('.filters button')],rows=[...document.querySelectorAll('.arch li[data-topic]')],c=document.getElementById('count');
  const show=f=>{let n=0;rows.forEach(r=>{const v=f==='all'||r.dataset.topic===f;r.hidden=!v;if(v)n++});c.textContent=n+(n===1?' article':' articles')};
  fb.forEach(b=>b.addEventListener('click',()=>{fb.forEach(x=>x.setAttribute('aria-pressed',x===b));show(b.dataset.f)}));
- show('all');
+ const h=location.hash.slice(1),b0=fb.find(b=>b.dataset.f===h);
+ if(b0){fb.forEach(x=>x.setAttribute('aria-pressed',x===b0));show(h)}else show('all');
 }
 </script>
 <script data-goatcounter="https://guydebasto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

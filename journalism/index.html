@@ -69,6 +69,12 @@ figcaption b{color:var(--ink);font-weight:600}
 .b4{grid-column:span 4}
 .b8{grid-column:span 8}
 .band>section{min-width:0}
+.secs{list-style:none;margin:0;padding:0}
+.secs li{display:flex;justify-content:space-between;border-bottom:1px solid var(--hair);padding:9px 0;font-size:14px;font-weight:500}
+.secs a{text-decoration:none}.secs a:hover{text-decoration:underline;color:var(--link)}
+.secs span{color:var(--soft)}
+.pic{margin:10px 0 4px}
+.pic img{aspect-ratio:4/3;object-fit:cover;width:100%}
 .side figure img{aspect-ratio:4/3;object-fit:cover;object-position:50% 30%}
 .band .body p{text-align:left}
 .band>section+section{border-left:1px solid var(--hair);padding-left:28px;margin-left:-1px}
@@ -118,7 +124,7 @@ footer{border-top:1px solid var(--rule);margin-top:28px;padding-top:8px;display:
 <div class="mast">
 <p class="ear"><b>The journalism</b>News, comment, sport and satire for Roar News.</p>
 <h1 class="title">Guy de Basto</h1>
-<p class="ear r"><b>33 bylines</b>All from 2026, most with a co-author.</p>
+<p class="ear r"><b>32 bylines</b>All from 2026, most with a co-author.</p>
 </div>
 <div class="tie" aria-hidden="true"></div>
 <div class="dateline sans">
@@ -133,7 +139,7 @@ footer{border-top:1px solid var(--rule);margin-top:28px;padding-top:8px;display:
 <article class="lead">
 <p class="kicker">ROAR NEWS · LATEST NEWS</p>
 <h2 class="hl"><a href="https://roarnews.co.uk/2026/kings-college-london-affected-by-turnitin-cybersecurity-incident-shuts-down-access/">King’s College London affected by Turnitin cybersecurity incident, shuts down access</a></h2>
-<p class="dek">Thirty-three bylines in 2026 on King’s, the students’ union, London, sport and culture.</p>
+<p class="dek">Thirty-two bylines in 2026 on King’s, the students’ union, London, sport and culture.</p>
 <p class="by sans">By <b>Guy de Basto</b> and Jonathan Mong, Roar News, 2 December 2026</p>
 <div class="leadbody">
 <figure><img src="../img/match-sq.jpg" width="800" height="800" fetchpriority="high" alt="A King’s shirt and a Queen Mary shirt laid on the pitch, with both teams lined up behind them under floodlights"><figcaption><b>King’s and Queen Mary</b> line up for UNHCR. <a href="https://roarnews.co.uk/2026/beyond-the-match-report-kings-and-queen-mary-unite-through-football-for-unhcr/">Read the match report</a>.</figcaption></figure>
@@ -155,21 +161,31 @@ footer{border-top:1px solid var(--rule);margin-top:28px;padding-top:8px;display:
 <li><h3><a href="https://roarnews.co.uk/2026/most-returning-students-shut-out-of-kings-halls-booking-system/">Most returning students shut out of King’s halls booking system</a></h3><span class="meta">15 June 2026</span></li>
 <li><h3><a href="https://roarnews.co.uk/2026/children-as-young-as-11-could-receive-puberty-blockers-under-kings-trial/">Children as young as 11 could receive puberty blockers under King’s trial</a></h3><span class="meta">18 July 2026, with Mustafa Dassu</span></li>
 </ol>
-<p class="more"><a href="../writing.html">All 33 articles, with filters</a></p>
+<p class="more"><a href="../writing.html">All 32 articles</a></p>
+<h2 class="boxhead sans" style="margin-top:22px">BY SECTION</h2>
+<ul class="secs sans">
+<li><a href="../writing.html#news">News</a><span>11</span></li>
+<li><a href="../writing.html#societies">KCLSU and societies</a><span>5</span></li>
+<li><a href="../writing.html#comment">Comment and culture</a><span>4</span></li>
+<li><a href="../writing.html#sport">Sport</a><span>12</span></li>
+</ul>
+
 </aside>
 </div>
 
 <div class="band">
 <section class="b4" aria-labelledby="ch1">
 <h2 class="boxhead sans" id="ch1">COMMENT AND FEATURES</h2>
+<figure class="pic"><img src="../img/kick-sm.jpg" width="900" height="675" loading="lazy" alt="Guy, in red kit, kicking a field goal for the KCL Regents in the rain"><figcaption>Kicking for the KCL Regents. I write sport for Roar too.</figcaption></figure>
 <div class="post"><h3><a href="https://roarnews.co.uk/2026/the-inevitable-return-of-andy-burnham-a-guide-to-the-makerfield-by-election/">The inevitable return of Andy Burnham: a guide to the Makerfield by-election</a></h3><span class="meta">Comment, 13 June 2026, with Zaynab Ali</span></div>
-<div class="post"><h3><a href="https://roarnews.co.uk/2026/make-rapists-think-twice-enough-and-their-mission/">Make rapists think twice: Enough and their mission</a></h3><span class="meta">Features, 12 July 2026</span></div>
+<div class="post"><h3><a href="https://roarnews.co.uk/2026/dover-castle-says-goodbye/">Dover Castle says goodbye</a></h3><span class="meta">Culture, 5 September 2026, with Niamh Cunningham</span></div>
 <div class="post"><h3><a href="https://roarnews.co.uk/2026/eleven-metres-of-absolute-truth-why-the-penalty-kick-is-the-ultimate-test-of-character/">Eleven metres of absolute truth: why the penalty kick is the ultimate test of character</a></h3><span class="meta">Sport, 6 July 2026</span></div>
 <div class="post"><h3><a href="https://roarnews.co.uk/2026/the-kings-jester-kings-student-remains-marxist-despite-middle-class-upbringing/">The King’s Jester: King’s student remains Marxist despite middle class upbringing</a></h3><span class="meta">Satire, 30 May 2026</span></div>
 </section>
 
 <section class="b4" id="appointments" aria-labelledby="aph">
 <h2 class="boxhead sans" id="aph">THE EDITOR’S DESK</h2>
+<figure class="pic"><img src="../img/eton-sq.jpg" width="600" height="600" loading="lazy" alt="Guy as a schoolboy at Eton, smiling, sitting on a wall above a playing field"><figcaption>Where the writing started: Eton, and the Oxford Scholastica essay prize in Politics.</figcaption></figure>
 <ul class="apt">
 <li><span class="y">2026</span><div><b><a href="https://kcuskingsway.substack.com/">Editor-in-Chief, Kingsway</a></b><span>The King’s Union magazine, until November 2026.</span></div></li>
 <li><span class="y">2026</span><div><b><a href="mailto:guydebasto@gmail.com?subject=Vanguard">Editor-in-Chief, Vanguard</a></b><span>KCL’s military history magazine.</span></div></li>
