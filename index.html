@@ -70,7 +70,14 @@ main p{max-width:34em}
 @media(min-width:760px){.open{grid-template-columns:minmax(200px,1fr) 1.65fr 1.7fr;align-items:start}.open img{aspect-ratio:4/5}.pieces a{grid-template-columns:1.7fr 1fr;align-items:baseline}.jobs{grid-template-columns:1fr 1fr}.me2{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.big{white-space:normal;font-size:27vw}.open img{aspect-ratio:4/3;order:1}}
 @media(max-width:759px){.open img{aspect-ratio:4/3;order:1;max-width:480px}}
+/* opening: tie stripes cover the page, then slide off along their own angle. First visit in a session only, off under reduced motion */
+@media(prefers-reduced-motion:no-preference){
+ .cur::after{content:"";position:fixed;inset:0;z-index:99;pointer-events:none;background:repeating-linear-gradient(-55deg,#17713f 0 clamp(70px,11vw,170px),#2b47a8 0 clamp(140px,22vw,340px));animation:curtain .75s cubic-bezier(.7,0,.2,1) .15s both}
+ .cur .wide{animation-delay:.45s!important}
+}
+@keyframes curtain{from{clip-path:polygon(0 0,170% 0,100% 100%,-70% 100%)}to{clip-path:polygon(170% 0,170% 0,100% 100%,100% 100%);visibility:hidden}}
 </style>
+<script>try{sessionStorage.seen||(document.documentElement.classList.add('cur'),sessionStorage.seen=1)}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#work">Skip to my work</a>
