@@ -220,7 +220,7 @@ cite{font-style:normal}
 .tl .y{padding-top:18px}
 @media(max-width:600px){.tl .y{padding-top:17px}}
 .tl b,footer span{text-wrap:balance}
-#linkedin li:first-child>a{padding-top:0}
+
 .copy{border-bottom:0;padding:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;vertical-align:baseline}
 @media(forced-colors:active){.top nav a[aria-current]{text-decoration:underline}}
 
