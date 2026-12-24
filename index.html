@@ -42,10 +42,15 @@ main>.sec{box-sizing:border-box;padding:0 max(4vw,20px);padding-top:clamp(64px,8
 .pieces a:hover h3 span,.pieces a:focus-visible h3 span{background-size:100% 5px}
 .pieces p{margin:0;font-size:1.0625rem;color:var(--soft)}
 .pieces small{display:block;margin-top:6px;font:400 .9375rem var(--sans)}
-.li-posts{list-style:none;margin:0;padding:0}.li-posts li{border-top:1px solid var(--rule)}.li-posts a{display:block;padding:20px 0;color:var(--ink);text-decoration:none}
-.li-posts h3{font:500 clamp(1.25rem,2vw,1.5rem)/1.25 var(--serif);margin:0;text-wrap:balance}.li-posts a:hover h3{text-decoration:underline;text-decoration-color:var(--g);text-decoration-thickness:2px;text-underline-offset:4px}
-.li-posts p{margin:6px 0;font-size:1.0625rem;color:var(--soft)}.li-posts .meta{font:400 .9375rem var(--sans);color:var(--soft)}
-@media(min-width:760px){.li-posts a{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);column-gap:40px}.li-posts .meta{grid-column:2;grid-row:2}.li-posts h3{grid-row:1/3}.li-posts p{margin:0 0 6px}}
+.lk{background:#2b47a8;color:#fff;margin-top:clamp(64px,8vw,112px);padding:clamp(56px,7vw,96px) 0}.lk h2{margin:0 0 clamp(24px,3vw,40px);font-size:clamp(1.6rem,2.6vw,2.1rem)}.lk a{color:#fff}.lk a:focus-visible{outline-color:#fff}
+.li-posts{list-style:none;margin:0;padding:0;display:grid;gap:clamp(32px,4vw,48px)}.li-posts a{display:block;text-decoration:none}
+.li-posts h3{font:500 clamp(1.5rem,2.4vw,2rem)/1.15 var(--serif);letter-spacing:-.015em;margin:0;text-wrap:balance}.li-posts li:first-child h3{font-weight:600;font-size:clamp(2.6rem,7.4vw,6.4rem);line-height:.98;letter-spacing:-.035em;font-variation-settings:"opsz" 72}
+.li-posts p{margin:12px 0 8px;max-width:34em}.li-posts li:first-child p{font-size:clamp(1.1875rem,1.8vw,1.5rem);margin-top:20px}.li-posts .meta{font:400 .9375rem var(--sans)}
+.li-posts a:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.12em}
+.li-posts li+li{border-top:8px solid;border-image:repeating-linear-gradient(-55deg,#17713f 0 16px,#fff 16px 32px) 8;padding-top:20px}
+.lk .more{margin:clamp(32px,4vw,48px) 0 0}.lk .more a{font:500 1.25rem var(--sans)}
+@media(min-width:760px){.li-posts{grid-template-columns:1fr 1fr}.li-posts li:first-child{grid-column:1/3}}
+@media print{.lk{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 .jobs{list-style:none;margin:0;padding:0;display:grid;gap:32px 48px}
 .jobs h3{font:600 1.375rem/1.25 var(--serif);margin:0 0 4px}
 .jobs h3 a{color:var(--ink);text-decoration:none}.jobs h3 a:hover{text-decoration:underline;text-decoration-color:var(--g)}
@@ -131,13 +136,13 @@ main p{max-width:34em}
 <li><a href="https://roarnews.co.uk/2026/eleven-metres-of-absolute-truth-why-the-penalty-kick-is-the-ultimate-test-of-character/"><h3><span>Eleven metres of absolute truth: why the penalty kick is the ultimate test of character</span></h3><p>I argue that a penalty tests character more than ability, using Southgate’s miss and Pirlo’s chip.<small>Roar News, 6 July 2026</small></p></a></li>
 </ol>
 <p class="more"><a href="writing.html">All my articles and essays</a></p></section>
-<section class="w sec" id="linkedin" aria-labelledby="lh"><h2 id="lh">Latest on LinkedIn</h2>
+<section class="lk" id="linkedin" aria-labelledby="lh" style="max-width:none"><div class="w"><h2 id="lh">Latest on LinkedIn</h2>
 <ol class="li-posts">
  <li><a href="https://www.linkedin.com/posts/guy-de-basto_they-say-that-as-you-get-older-you-become-activity-7538981419528916992-jB0C"><h3>They say that as you get older, you become wiser.</h3><p class="sum">I turned 20 today, and I figure there must be some delay on my end.</p><span class="meta">LinkedIn, <time datetime="2026-12-16">16 December 2026</time></span></a></li>
   <li><a href="https://www.linkedin.com/posts/guy-de-basto_guy-de-basto-author-at-roar-news-activity-7538618986717122578-mYZ1"><h3>So I accidentally got the most-read Roar News piece of all time…</h3><p class="sum">I certainly didn’t expect it to reach the top spot, but in hindsight, when London’s No. 1 student pub shuts down, it was bound to attract attention.</p><span class="meta">LinkedIn, <time datetime="2026-12-15">15 December 2026</time></span></a></li>
   <li><a href="https://www.linkedin.com/posts/guy-de-basto_is-your-dentist-called-dennis-theres-probably-activity-7538256540638576640-n48x"><h3>Is your dentist called Dennis? There’s probably a better chance than you’d expect…</h3><p class="sum">It was a privilege to have my piece on the myth of nominative determinism published in Woolf.</p><span class="meta">LinkedIn, <time datetime="2026-12-14">14 December 2026</time></span></a></li>
 </ol>
-<p class="more"><a rel="me" href="https://www.linkedin.com/in/guy-de-basto">Follow me on LinkedIn</a></p></section>
+<p class="more"><a rel="me" href="https://www.linkedin.com/in/guy-de-basto">Follow me on LinkedIn</a></p></div></section>
 <section class="w sec" aria-labelledby="jh" style="max-width:1180px;margin-top:0"><h2 id="jh">What I do</h2>
 <ul class="jobs">
 <li><h3><a href="https://kingsunion.org.uk">Director of Operations, King’s Union</a></h3><p>I run finance, growth and marketing for KCL’s debating society. I was its founding Treasurer. In November I chaired its debate on whether the West should rearm.</p><p><a href="https://kingsunion.org.uk">More info<span class="vh"> about Director of Operations, King’s Union</span></a></p></li>
