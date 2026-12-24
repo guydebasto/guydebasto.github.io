@@ -19,14 +19,14 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Cdefs%3E%3Cpattern%20id='s'%20width='16'%20height='16'%20patternUnits='userSpaceOnUse'%20patternTransform='rotate%2835%29'%3E%3Crect%20width='8'%20height='16'%20fill='%231f8a52'/%3E%3Crect%20x='8'%20width='8'%20height='16'%20fill='%232b47a8'/%3E%3C/pattern%3E%3C/defs%3E%3Crect%20width='64'%20height='64'%20fill='url%28%23s%29'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=29">
+<link rel="stylesheet" href="site.css?v=30">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Guy de Basto","url":"https://guydebasto.github.io/","image":"https://guydebasto.github.io/og.jpg?v=2","description":"Writing on the issues that matter most. Politics student at King’s College London and Roar News reporter.","jobTitle":"Director of Operations, King’s Union","affiliation":{"@type":"CollegeOrUniversity","name":"King’s College London"},"knowsAbout":["Public policy","Education policy","UK politics"],"knowsLanguage":["English","French","German","Spanish"],"sameAs":["https://www.instagram.com/guydebasto/","https://www.linkedin.com/in/guy-de-basto","https://roarnews.co.uk/author/guy-de-basto/","https://www.kingsunion.org.uk/team/guy-de-basto"]}}</script>
 
 <noscript><style>.filters,.copy{display:none}</style></noscript>
 <style>
 .top{max-width:1180px;box-sizing:border-box;padding:20px max(4vw,20px)}
 .big{font:600 clamp(4rem,14.5vw,11.9rem)/.86 var(--serif);letter-spacing:-.045em;font-variation-settings:"opsz" 72;margin:clamp(8px,2vw,24px) 0 0 -.03em;white-space:nowrap}
-.wide{view-transition-name:tie;height:clamp(14px,1.8vw,24px);margin:clamp(20px,3vw,40px) 0 0;background:repeating-linear-gradient(-55deg,var(--g) 0 22px,var(--b) 22px 44px)}
+.wide{height:clamp(14px,1.8vw,24px);margin:clamp(20px,3vw,40px) 0 0;background:repeating-linear-gradient(-55deg,var(--g) 0 22px,var(--b) 22px 44px)}
 @media(prefers-reduced-motion:no-preference){.wide{animation:tie .9s cubic-bezier(.6,0,.2,1) both}}
 @keyframes tie{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
 .open{display:grid;gap:24px 48px;padding-top:32px;padding-bottom:clamp(48px,6vw,80px)}
@@ -37,20 +37,16 @@
 main>.sec{box-sizing:border-box;padding:0 max(4vw,20px);padding-top:clamp(64px,8vw,112px)}
 .pieces{list-style:none;margin:0;padding:0}
 .pieces a{display:grid;gap:6px 40px;padding:26px 0;color:var(--ink);text-decoration:none}
-.pieces h3{font:500 clamp(1.75rem,3.9vw,3.125rem)/1.06 var(--serif);letter-spacing:-.02em;margin:0;text-wrap:balance}
-.pieces h3 span{background:repeating-linear-gradient(90deg,var(--g) 0 16px,var(--b) 16px 32px) 0 100%/0 5px no-repeat;transition:background-size .45s cubic-bezier(.2,.7,.2,1);padding-bottom:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.pieces a:hover h3 span,.pieces a:focus-visible h3 span{background-size:100% 5px}
+.pieces h3{font:500 clamp(1.75rem,3.9vw,3.125rem)/1.18 var(--serif);letter-spacing:-.02em;margin:0;text-wrap:balance}
+.pieces h3 span{background:repeating-linear-gradient(90deg,var(--g) 0 16px,var(--b) 16px 32px) 0 100%/100% 2px no-repeat;transition:background-size .3s cubic-bezier(.2,.7,.2,1);padding-bottom:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.pieces a:hover h3 span,.pieces a:focus-visible h3 span{background-size:100% 6px}
 .pieces p{margin:0;font-size:1.0625rem;color:var(--soft)}
 .pieces small{display:block;margin-top:6px;font:400 .9375rem var(--sans)}
-.lk{background:#2b47a8;color:#fff;margin-top:clamp(64px,8vw,112px);padding:clamp(56px,7vw,96px) 0}.lk h2{margin:0 0 clamp(24px,3vw,40px);font-size:clamp(1.6rem,2.6vw,2.1rem)}.lk a{color:#fff}.lk a:focus-visible{outline-color:#fff}
-.li-posts{list-style:none;margin:0;padding:0;display:grid;gap:clamp(32px,4vw,48px)}.li-posts a{display:block;text-decoration:none}
-.li-posts h3{font:500 clamp(1.5rem,2.4vw,2rem)/1.15 var(--serif);letter-spacing:-.015em;margin:0;text-wrap:balance}.li-posts li:first-child h3{font-weight:600;font-size:clamp(2.6rem,7.4vw,6.4rem);line-height:.98;letter-spacing:-.035em;font-variation-settings:"opsz" 72}
-.li-posts p{margin:12px 0 8px;max-width:34em}.li-posts li:first-child p{font-size:clamp(1.1875rem,1.8vw,1.5rem);margin-top:20px}.li-posts .meta{font:400 .9375rem var(--sans)}
-.li-posts a:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.12em}
-.li-posts li+li{border-top:8px solid;border-image:repeating-linear-gradient(-55deg,#17713f 0 16px,#fff 16px 32px) 8;padding-top:20px}
-.lk .more{margin:clamp(32px,4vw,48px) 0 0}.lk .more a{font:500 1.25rem var(--sans)}
-@media(min-width:760px){.li-posts{grid-template-columns:1fr 1fr}.li-posts li:first-child{grid-column:1/3}}
-@media print{.lk{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.lk{margin-top:clamp(64px,8vw,112px)!important;padding:0!important}.lk .wide{margin:0 0 28px;height:8px;animation:none}
+.li-posts{list-style:none;margin:0;padding:0;display:grid;gap:28px 48px}.li-posts a{display:block;color:var(--ink);text-decoration:none}
+.li-posts h3{font:500 clamp(1.375rem,2vw,1.625rem)/1.2 var(--serif);letter-spacing:-.01em;margin:0;text-wrap:balance;text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:2px;text-underline-offset:5px}
+.li-posts a:hover h3,.li-posts a:focus-visible h3{text-decoration-color:var(--b)}.li-posts p{margin:12px 0 6px;font-size:1.0625rem;color:var(--soft)}.li-posts .meta{font:400 .9375rem var(--sans);color:var(--soft)}
+@media(min-width:760px){.li-posts{grid-template-columns:repeat(3,1fr)}}
 .jobs{list-style:none;margin:0;padding:0;display:grid;gap:32px 48px}
 .jobs h3{font:600 1.375rem/1.25 var(--serif);margin:0 0 4px}
 .jobs h3 a{color:var(--ink);text-decoration:none}.jobs h3 a:hover{text-decoration:underline;text-decoration-color:var(--g)}
@@ -77,11 +73,11 @@ main p{max-width:34em}
 }
 @keyframes curtain{from{clip-path:polygon(0 0,170% 0,100% 100%,-70% 100%)}to{clip-path:polygon(170% 0,170% 0,100% 100%,100% 100%);visibility:hidden}}
 .hx{color:#fff;display:grid;margin-top:-84px}.top.home{position:relative;z-index:3;max-width:none;padding:20px max(4vw,20px)}.home nav a{color:#fff}
-.hx .n{background:#2b47a8;padding:96px max(4vw,20px) 28px}.hx h1{font:600 clamp(5.2rem,25.5vw,8rem)/.84 var(--serif);letter-spacing:-.05em;margin:0 0 24px -.03em;font-variation-settings:"opsz" 72;white-space:nowrap}
+.hx .n{background:#2b47a8;padding:96px max(4vw,20px) 28px}.hx h1{font:600 clamp(5.2rem,25.5vw,8rem)/.84 var(--serif);letter-spacing:-.05em;margin:0 0 .13em -.03em;font-variation-settings:"opsz" 72;white-space:nowrap}
 .hx .t{font:500 clamp(1.5rem,2.1vw,2rem)/1.15 var(--serif);margin:0}.hx .ph{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 26%}
-.hx .wide{margin:0}.hx .h{background:#0e1a33;background:light-dark(#0e1a33,#16264a);padding:24px max(4vw,20px) 24px}.hx h2{font:600 clamp(1.9rem,3.5vw,3.1rem)/1.05 var(--serif);letter-spacing:-.025em;margin:0 0 16px;text-wrap:balance}
+.hx .wide{view-transition-name:tie;margin:0 0 16px;width:min(100%,38rem);height:clamp(14px,1.5vw,20px);background:repeating-linear-gradient(-55deg,#17713f 0 22px,#9db4ff 22px 44px)}.hx .h{background:#0e1a33;background:light-dark(#0e1a33,#16264a);padding:20px max(4vw,20px) 20px}.hx h2{font:600 clamp(1.9rem,3.5vw,3.1rem)/1.05 var(--serif);letter-spacing:-.025em;margin:0 0 16px;text-wrap:balance}
 .hx .c{display:grid;gap:12px 48px}.hx p{max-width:none}.hx .c p{margin:0 0 8px}.hx .go{justify-content:flex-start;margin:0}.hx a{color:#fff}.hx a:focus-visible{outline-color:#fff}
-@media(min-width:760px){.top.home{justify-content:flex-start}body:has(.w) header.top.home,.hx .n,.hx .h{padding-left:max(clamp(20px,4vw,51px),calc((100vw - 1180px)/2 + 51px))!important}.hx{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}.hx .n{display:flex;flex-direction:column;justify-content:space-between;padding-top:88px;padding-bottom:16px}.hx h1{font-size:min(15.6vw,14.5rem)}.hx .ph{height:max(100%,min(56vh,480px));aspect-ratio:auto}.hx .pw{position:relative;min-height:min(56vh,480px)}.hx .pw .ph{position:absolute;inset:0;height:100%}.hx .wide,.hx .h{grid-column:1/3}.hx .c{grid-template-columns:1fr 1fr}.hx .h{padding-right:max(clamp(20px,4vw,51px),calc((100vw - 1180px)/2 + 51px))}}
+@media(min-width:760px){.top.home{justify-content:flex-start}body:has(.w) header.top.home,.hx .n,.hx .h{padding-left:max(clamp(20px,4vw,51px),calc((100vw - 1180px)/2 + 51px))!important}.hx{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}.hx .n{display:flex;flex-direction:column;justify-content:space-between;padding-top:84px;padding-bottom:16px}.hx h1{font-size:min(14.8vw,14rem)}.hx .ph{height:max(100%,min(56vh,480px));aspect-ratio:auto}.hx .pw{position:relative;min-height:min(56vh,480px)}.hx .pw .ph{position:absolute;inset:0;height:100%}.hx .h{grid-column:1/3}.hx .c{grid-template-columns:1fr 1fr}.hx .h{padding-right:max(clamp(20px,4vw,51px),calc((100vw - 1180px)/2 + 51px))}}
 @media print{.hx .n,.hx .h{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 </style>
 <script>try{sessionStorage.seen||(document.documentElement.classList.add('cur'),sessionStorage.seen=1)}catch(e){}</script>
@@ -91,9 +87,8 @@ main p{max-width:34em}
 <aside class="wip" aria-label="Site status">Work in progress. I’m still building this site.</aside>
 <header class="top home"><nav aria-label="Site"><a href="writing.html">Work</a><a href="timeline.html">Timeline</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 <main id="top">
-<div class="hx"><div class="n"><h1>Guy de<br>Basto</h1><p class="t">Writing on the issues that matter most</p></div>
+<div class="hx"><div class="n"><div><h1>Guy de<br>Basto</h1><div class="wide" aria-hidden="true"></div></div><p class="t">Writing on the issues that matter most</p></div>
 <div class="pw"><img class="ph" src="img/strand.jpg" width="880" height="1100" fetchpriority="high" alt="Guy in a navy suit and his green and blue striped tie, smiling, on the Strand outside King’s"></div>
-<div class="wide" aria-hidden="true"></div>
 <div class="h"><h2>I’m looking for a policy research internship for summer 2027.</h2><div class="c"><p>I’m a Politics student at King’s College London. I report for the student paper, Roar News, write essays for Woolf magazine and work on policy data.</p><div><p>I’m free from mid June to early September, and I’ll be in the UK. I’m happy to work remotely too.</p><p class="go"><a href="writing.html">See my work</a><a href="#contact">Get in touch</a><a rel="me" href="https://www.linkedin.com/in/guy-de-basto">LinkedIn</a></p></div></div></div></div>
 <div class="band-n" id="graphs" role="region" aria-labelledby="gh"><div class="w">
  <div class="gtop"><h2 id="gh">Policy in graphs</h2></div>
@@ -146,6 +141,7 @@ main p{max-width:34em}
 </ol>
 <p class="more"><a href="writing.html">All my articles and essays</a></p></section>
 <section class="lk" id="linkedin" aria-labelledby="lh" style="max-width:none"><div class="w"><h2 id="lh">Latest on LinkedIn</h2>
+<div class="wide" aria-hidden="true"></div>
 <ol class="li-posts">
  <li><a href="https://www.linkedin.com/posts/guy-de-basto_they-say-that-as-you-get-older-you-become-activity-7538981419528916992-jB0C"><h3>They say that as you get older, you become wiser.</h3><p class="sum">I turned 20 today, and I figure there must be some delay on my end.</p><span class="meta">LinkedIn, <time datetime="2026-12-16">16 December 2026</time></span></a></li>
   <li><a href="https://www.linkedin.com/posts/guy-de-basto_guy-de-basto-author-at-roar-news-activity-7538618986717122578-mYZ1"><h3>So I accidentally got the most-read Roar News piece of all time…</h3><p class="sum">I certainly didn’t expect it to reach the top spot, but in hindsight, when London’s No. 1 student pub shuts down, it was bound to attract attention.</p><span class="meta">LinkedIn, <time datetime="2026-12-15">15 December 2026</time></span></a></li>
