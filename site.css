@@ -250,7 +250,7 @@ main>.band-n:first-child::before{content:"";display:block;height:clamp(14px,1.8v
 @media(min-width:900px){main:has(>.band-n:first-child)>section{margin-left:calc(max(0px,(100% - 1180px)/2) + clamp(20px,4vw,51px));padding-left:0}}
 body:has(main>.band-n:first-child) footer{box-sizing:border-box;width:auto;max-width:1180px}
 @media(forced-colors:active){.chart text{fill:CanvasText!important}.chart .ax,.chart .mk{stroke:CanvasText}}
-@media print{.band-n,.end,.wide,.tie{print-color-adjust:exact;-webkit-print-color-adjust:exact}.chart svg{visibility:visible!important;max-width:100%;height:auto}.play polyline,.play .v{animation:none!important;stroke-dasharray:none!important}.again,.copy{display:none}}
+@media print{.band-n,.end,.wide,.tie{print-color-adjust:exact;-webkit-print-color-adjust:exact}.chart svg{opacity:1!important;max-width:100%;height:auto}.play polyline,.play .v{animation:none!important;stroke-dasharray:none!important}.again,.copy{display:none}}
 .finding .num{display:block;font-size:clamp(4.2rem,14.1vw,11.2rem);line-height:.9;letter-spacing:-.05em;margin:.12em 0 .1em -.03em;white-space:nowrap;font-variant-numeric:lining-nums}
 .chart .old{stroke:#6d7c9f}.chart .q{fill:#a9b5cc;font-weight:500}
 @media(max-width:600px){.finding .num{white-space:normal;font-size:27vw}}
@@ -259,7 +259,7 @@ body:has(main>.band-n:first-child) footer{box-sizing:border-box;width:auto;max-w
 .band-n>.w{overflow:hidden}
 .gtop{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;justify-content:space-between;margin-bottom:clamp(20px,3vw,36px)}.gtop h2{margin:0;font-size:clamp(1.6rem,2.6vw,2.1rem)}
 .ctl{display:flex;align-items:center;gap:24px;font:500 1rem var(--sans);color:#c6cfdf}.ctl[hidden]{display:none}
-.ctl button{font:inherit;color:#8fe0b2;background:none;border:0;padding:0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}.ctl button:disabled{opacity:.45;cursor:default;text-decoration:none}
+.ctl button{font:inherit;color:#8fe0b2;background:none;border:0;padding:0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}.ctl button[aria-disabled=true]{opacity:.45;cursor:default;text-decoration:none}
 .gcar{list-style:none;margin:0;padding:0;display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;transition:height .35s ease}
 .gcar::-webkit-scrollbar{display:none}.gcar:focus-visible{outline:2px solid #8fe0b2;outline-offset:6px}
 .gcar>li{flex:0 0 100%;min-width:0;overflow:clip;overflow-clip-margin:0;scroll-snap-align:start;scroll-snap-stop:always}.gcar>li>div{padding:.1px 0 8px}
@@ -271,6 +271,13 @@ body:has(main>.band-n:first-child) footer{box-sizing:border-box;width:auto;max-w
 @media(max-width:600px){.gcar .num{font-size:26vw}.gcar .num.long{font-size:23vw}}
 .band-n p{max-width:none}.band-n .note{max-width:36em}
 .home a:focus-visible{outline-color:currentColor}
-.band-n>.w{position:relative}.ctl{justify-content:space-between;margin-top:20px}.ctl button{display:grid;place-items:center;width:48px;height:48px;color:#fff}.ctl button:hover:not(:disabled){color:#ffd23f}.ctl button:disabled{opacity:.35}
+.band-n>.w{position:relative}.ctl{justify-content:space-between;margin-top:20px}.ctl button{display:grid;place-items:center;width:48px;height:48px;color:#fff}.ctl button:hover:not([aria-disabled=true]){color:#ffd23f}.ctl button[aria-disabled=true]{opacity:.35}
 @media(min-width:1180px){.ctl{justify-content:center;margin-top:12px}.ctl button{position:absolute;top:clamp(300px,30vw,420px);height:72px}.ctl #prev{left:1px}.ctl #next{right:1px}}
 .essays h3{line-height:1.35}
+
+.gtop .ctl{margin:0;gap:12px}
+@media(max-width:600px){.gtop{margin-bottom:12px}.gtop .ctl{flex:1 0 100%}}
+.finding .num,.gcar .num{white-space:normal}
+.ilist{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:0 24px;font:500 1rem var(--sans)}.essays .ilist li{border:0;padding:0}.ilist a{display:inline-flex;align-items:center;min-height:44px}
+.meta .own,.interests{color:var(--soft)}
+.gcar>li{scroll-margin-top:170px}main p a{overflow-wrap:anywhere}

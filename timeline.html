@@ -9,7 +9,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Cdefs%3E%3Cpattern%20id='s'%20width='16'%20height='16'%20patternUnits='userSpaceOnUse'%20patternTransform='rotate%2835%29'%3E%3Crect%20width='8'%20height='16'%20fill='%231f8a52'/%3E%3Crect%20x='8'%20width='8'%20height='16'%20fill='%232b47a8'/%3E%3C/pattern%3E%3C/defs%3E%3Crect%20width='64'%20height='64'%20fill='url%28%23s%29'/%3E%3Crect%20x='6'%20y='6'%20width='52'%20height='52'%20rx='6'%20fill='%23fff'/%3E%3Ctext%20x='32'%20y='51'%20text-anchor='middle'%20font-family='Georgia,serif'%20font-weight='700'%20font-size='48'%20fill='%230e1a33'%3EW%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=30">
+<link rel="stylesheet" href="site.css?v=31">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0e1a33" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
@@ -18,7 +18,7 @@
 <meta property="og:description" content="Guy de Basto’s timeline from 2023 to 2027: Eton, King’s College London, the King’s Union, Roar News, Woolf and the University of North Carolina.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://guydebasto.github.io/timeline.html">
-<meta property="og:image" content="https://guydebasto.github.io/og.jpg?v=2">
+<meta property="og:image" content="https://guydebasto.github.io/og.jpg?v=3">
 <meta property="og:image:alt" content="Guy de Basto’s name in white on blue, beside a photo of him smiling in a navy suit">
 <meta name="twitter:card" content="summary_large_image">
 <style>
@@ -74,15 +74,28 @@ body footer{box-sizing:border-box;width:auto;max-width:1180px;margin-top:0;borde
  .on .y li.lp figure img{width:min(100%,380px)}
 }
 @media(prefers-reduced-motion:reduce),print{.on .y figure img{clip-path:none!important}}
+/* shorter page; the year sits in its own strip at the top, so photos pass under it and never over it */
+.y{padding:clamp(32px,5vw,56px) 0}.y li{padding-bottom:clamp(32px,4vw,48px)}
+.also ul{list-style:none;margin:0;padding:0}.also ul li{padding:0 0 12px;color:var(--mut);max-width:32em}.also ul li::before{content:none}.also b{color:var(--fg);font-weight:600}
+.y figure img{width:min(100%,240px)}main:focus{outline:0}
+@media(min-width:760px){
+ .on .roll{grid-row:1/6;top:0;margin:0;font-size:clamp(7rem,12vw,10rem);background:inherit;z-index:3;padding-bottom:.02em;align-self:start}
+ .on .in{background:inherit}
+ .on .y,.on .y:first-of-type{padding:clamp(28px,4vw,48px) 0;scroll-margin-top:0}.on .y:last-of-type{padding:clamp(28px,4vw,48px) 0 clamp(64px,8vw,96px)}
+ .on .y li.lp{min-height:0}.on .y li.lp figure img{width:min(100%,280px)}
+ .on .y li.has:not(.lp){display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);gap:0 28px;align-items:start}
+ .on .y>ol>li.lp:first-child figure{top:clamp(120px,15vw,200px)}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <header class="top">
  <a class="me" href="./">Guy de Basto</a>
  <nav aria-label="Site"><a href="./">Home</a><a href="writing.html">Work</a><a href="timeline.html" aria-current="page">Timeline</a><a href="./#about">About</a><a href="./#contact">Contact</a></nav>
 </header>
 
-<main id="main">
+<main id="main" tabindex="-1">
 <div class="w th"><h1>Timeline</h1></div><div class="wide" aria-hidden="true"></div>
 <div class="w th"><p>I lived in the Cayman Islands for six years before school at Eton. This picks up in 2023.</p><p class="go"><a href="#y2023">2023</a><a href="#y2024">2024</a><a href="#y2025">2025</a><a href="#y2026">2026</a><a href="#y2027">2027</a></p></div>
 <div class="line" id="line"><div class="w in"><div class="spine" aria-hidden="true"><i></i></div><div class="roll" aria-hidden="true">202<b><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></b></div>
@@ -99,16 +112,17 @@ body footer{box-sizing:border-box;width:auto;max-width:1180px;margin-top:0;borde
 <li><div><h3>Writer and editor, Woolf</h3><p>I’ve written three essays for King’s liberal arts magazine and was one of its editors for Issue 5.</p><a href="https://woolfmagazine.wordpress.com/">More info<span class="vh"> about Writer and editor, Woolf</span></a></div></li>
 </ol></section>
 <section class="y" id="y2026" aria-labelledby="h2026"><h2 id="h2026">2026</h2><ol>
-<li><div><p class="d">April</p><h3>Presenter, Rugby Varsity</h3><p>I presented the live broadcast of King’s against UCL.</p></div></li>
 <li class="has "><figure><img src="img/pitch.jpg" width="674" height="842" loading="lazy" style="aspect-ratio:4/5;object-position:50% 40%" alt="Guy in a blazer with red face paint, talking to a player beside a floodlit pitch at night"></figure><div><h3>Reporter, Roar News</h3><p>32 pieces this year, on King’s, London and sport.</p><a href="writing.html">Read them</a></div></li>
-<li><div><h3>Spectrum Editor, King’s Think Tank</h3><p>I edit student policy writing on energy and the environment.</p><a href="https://kingsthinktankspectrum.wordpress.com/">More info<span class="vh"> about Spectrum Editor, King’s Think Tank</span></a></div></li>
 <li class="has lp"><figure><img src="img/redcross.jpg" width="880" height="660" loading="lazy" style="aspect-ratio:4/3;object-position:50% 40%" alt="Guy in a British Red Cross T-shirt, posing with claws out beside the students’ union’s lion mascot"></figure><div><h3>President, British Red Cross on Campus</h3><p>I ran King’s Red Cross society.</p></div></li>
-<li><div><h3>Founding editor, The Common</h3><p>A guide to accommodation for UK students.</p><a href="https://thecommonuk.org">More info<span class="vh"> about Founding editor, The Common</span></a></div></li>
-<li class="has"><figure><img src="img/union.jpg" width="608" height="760" loading="lazy" style="aspect-ratio:4/5;object-position:50% 40%" alt="Guy in a suit and his green and blue striped tie, listening in the audience"></figure><div><h3>Chief of Staff, King’s Union</h3><p>I did this for a term before moving to operations.</p></div></li>
-<li><div><h3>Editor-in-Chief, Vanguard</h3><p>KCL’s military history magazine, which launched in September.</p></div></li>
+<li><div><h3>Spectrum Editor, King’s Think Tank</h3><p>I edit student policy writing on energy and the environment.</p><a href="https://kingsthinktankspectrum.wordpress.com/">More info<span class="vh"> about Spectrum Editor, King’s Think Tank</span></a></div></li>
 <li class="has lp"><figure><img src="img/kick.jpg" width="600" height="450" loading="lazy" style="aspect-ratio:4/3;object-position:50% 50%" alt="Guy in a red Regents jersey kicking the ball from a teammate’s hold on a muddy pitch"></figure><div><h3>Strong safety and kicker, KCL Regents</h3><p>King’s American football team, usually in the rain.</p></div></li>
 <li class="has "><figure><img src="img/debate.jpg" width="760" height="770" loading="lazy" style="aspect-ratio:1;object-position:50% 20%" alt="Guy standing at a desk with a gavel, speaking into a microphone as he chairs a King’s Union debate"></figure><div><h3>Director of Operations, King’s Union</h3><p>I run finance, growth and marketing. In November I chaired the debate on whether the West should rearm.</p><a href="https://kingsunion.org.uk">More info<span class="vh"> about Director of Operations, King’s Union</span></a></div></li>
 <li class="has lp"><figure><img src="img/woolf.jpg" width="832" height="1040" loading="lazy" style="aspect-ratio:4/5;object-position:50% 40%" alt="Guy smiling and holding up a magazine open at his essay, Dennis the Dentist Was Never Real"></figure><div><p class="d">December</p><h3>Dennis the dentist was never real</h3><p>My third essay for Woolf, on whether your name shapes your life.</p><a href="https://drive.google.com/file/d/1P_ha1JG4NY2eA2dhrme6v5Vx20FC43WL/view">Read it</a></div></li>
+<li class="has also"><figure><img src="img/union.jpg" width="608" height="760" loading="lazy" style="aspect-ratio:4/5;object-position:50% 40%" alt="Guy in a suit and his green and blue striped tie, listening in the audience"></figure><div><h3>Also in 2026</h3><ul>
+<li><b>Presenter, Rugby Varsity.</b> I presented the live broadcast of King’s against UCL in April.</li>
+<li><b>Founding editor, <a href="https://thecommonuk.org">The Common</a>.</b> A guide to accommodation for UK students.</li>
+<li><b>Editor-in-Chief, Vanguard.</b> KCL’s military history magazine, which launched in September.</li>
+<li><b>Chief of Staff, King’s Union.</b> I did this for a term before moving to operations.</li></ul></div></li>
 </ol></section>
 <section class="y" id="y2027" aria-labelledby="h2027"><h2 id="h2027">2027</h2><ol>
 <li><div><p class="d">From January</p><h3>University of North Carolina</h3><p>A semester abroad.</p><a href="https://www.unc.edu/">More info<span class="vh"> about University of North Carolina</span></a></div></li>
@@ -117,10 +131,10 @@ body footer{box-sizing:border-box;width:auto;max-width:1180px;margin-top:0;borde
 </div></div>
 </main>
 <footer><div class="wrap">
- <span>© 2026 Guy de Basto, London. Updated December 2026.</span>
+ <span>© 2026 Guy de Basto, London. Updated December 2026.</span><a href="#">Back to top</a>
  <a rel="me" href="https://www.linkedin.com/in/guy-de-basto">LinkedIn</a><a rel="me" href="https://www.instagram.com/guydebasto/">Instagram</a><a href="privacy.html">Privacy</a>
 </div></footer>
 
-<script src="timeline.js?v=1"></script>
+<script src="timeline.js?v=2"></script>
 <script data-goatcounter="https://guydebasto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>

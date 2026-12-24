@@ -1,5 +1,5 @@
 # guydebasto.github.io
 
-Guy de Basto’s personal website: writing on the issues that matter most.
+Guy de Basto’s personal website: reporting, essays and policy data.
 
 Live at https://guydebasto.github.io
