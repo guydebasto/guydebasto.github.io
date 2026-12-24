@@ -76,6 +76,13 @@ main p{max-width:34em}
  .cur .wide{animation-delay:.45s!important}
 }
 @keyframes curtain{from{clip-path:polygon(0 0,170% 0,100% 100%,-70% 100%)}to{clip-path:polygon(170% 0,170% 0,100% 100%,100% 100%);visibility:hidden}}
+.hx{color:#fff;display:grid;margin-top:-84px}.top.home{position:relative;z-index:3;max-width:none;padding:20px max(4vw,20px)}.home nav a{color:#fff}
+.hx .n{background:#2b47a8;padding:96px max(4vw,20px) 28px}.hx h1{font:600 clamp(5.2rem,25.5vw,8rem)/.84 var(--serif);letter-spacing:-.05em;margin:0 0 24px -.03em;font-variation-settings:"opsz" 72;white-space:nowrap}
+.hx .t{font:500 clamp(1.5rem,2.1vw,2rem)/1.15 var(--serif);margin:0}.hx .ph{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 26%}
+.hx .wide{margin:0}.hx .h{background:#0e1a33;background:light-dark(#0e1a33,#16264a);padding:24px max(4vw,20px) 24px}.hx h2{font:600 clamp(1.9rem,3.5vw,3.1rem)/1.05 var(--serif);letter-spacing:-.025em;margin:0 0 16px;text-wrap:balance}
+.hx .c{display:grid;gap:12px 48px}.hx p{max-width:none}.hx .c p{margin:0 0 8px}.hx .go{justify-content:flex-start;margin:0}.hx a{color:#fff}.hx a:focus-visible{outline-color:#fff}
+@media(min-width:760px){.top.home{justify-content:flex-start}body:has(.w) header.top.home,.hx .n,.hx .h{padding-left:max(clamp(20px,4vw,51px),calc((100vw - 1180px)/2 + 51px))!important}.hx{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}.hx .n{display:flex;flex-direction:column;justify-content:space-between;padding-top:88px;padding-bottom:16px}.hx h1{font-size:min(15.6vw,14.5rem)}.hx .ph{height:max(100%,min(56vh,480px));aspect-ratio:auto}.hx .pw{position:relative;min-height:min(56vh,480px)}.hx .pw .ph{position:absolute;inset:0;height:100%}.hx .wide,.hx .h{grid-column:1/3}.hx .c{grid-template-columns:1fr 1fr}.hx .h{padding-right:max(clamp(20px,4vw,51px),calc((100vw - 1180px)/2 + 51px))}}
+@media print{.hx .n,.hx .h{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 </style>
 <script>try{sessionStorage.seen||(document.documentElement.classList.add('cur'),sessionStorage.seen=1)}catch(e){}</script>
 </head>
@@ -84,15 +91,10 @@ main p{max-width:34em}
 <aside class="wip" aria-label="Site status">Work in progress. I’m still building this site.</aside>
 <header class="top home"><nav aria-label="Site"><a href="writing.html">Work</a><a href="timeline.html">Timeline</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 <main id="top">
-<div class="w"><h1 class="big">Guy de Basto</h1></div>
+<div class="hx"><div class="n"><h1>Guy de<br>Basto</h1><p class="t">Writing on the issues that matter most</p></div>
+<div class="pw"><img class="ph" src="img/strand.jpg" width="880" height="1100" fetchpriority="high" alt="Guy in a navy suit and his green and blue striped tie, smiling, on the Strand outside King’s"></div>
 <div class="wide" aria-hidden="true"></div>
-<div class="w open">
- <img src="img/lib.jpg" width="640" height="640" fetchpriority="high" alt="Guy de Basto in a suit and his green and blue striped tie, smiling, in front of library shelves">
- <p class="tag">Writing on the issues that matter most</p>
- <div><p>I’m a Politics student at King’s College London. I report for the student paper, Roar News, write essays for Woolf magazine and work on policy data.</p>
- <p><b>I’m looking for a policy research internship for summer 2027.</b> I’m free from mid June to early September, and I’ll be in the UK. I’m happy to work remotely too.</p>
- <p class="go"><a href="#work">See my work</a><a href="#contact">Get in touch</a><a rel="me" href="https://www.linkedin.com/in/guy-de-basto">LinkedIn</a></p></div>
-</div>
+<div class="h"><h2>I’m looking for a policy research internship for summer 2027.</h2><div class="c"><p>I’m a Politics student at King’s College London. I report for the student paper, Roar News, write essays for Woolf magazine and work on policy data.</p><div><p>I’m free from mid June to early September, and I’ll be in the UK. I’m happy to work remotely too.</p><p class="go"><a href="writing.html">See my work</a><a href="#contact">Get in touch</a><a rel="me" href="https://www.linkedin.com/in/guy-de-basto">LinkedIn</a></p></div></div></div></div>
 <div class="band-n" id="graphs" role="region" aria-labelledby="gh"><div class="w">
  <div class="gtop"><h2 id="gh">Policy in graphs</h2></div>
  <ol class="gcar" id="car" tabindex="0" aria-label="Policy graphs. Swipe, or use the arrow keys">
