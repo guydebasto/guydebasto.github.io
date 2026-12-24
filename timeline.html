@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en-GB"><head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://guydebasto.goatcounter.com; font-src 'self'; connect-src https://guydebasto.goatcounter.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Timeline | Guy de Basto</title>
 <meta name="description" content="Guy de Basto’s timeline from 2023 to 2027: Eton, King’s College London, the King’s Union, Roar News, Woolf and the University of North Carolina.">
@@ -119,17 +121,6 @@ body footer{box-sizing:border-box;width:auto;max-width:1180px;margin-top:0;borde
  <a rel="me" href="https://www.linkedin.com/in/guy-de-basto">LinkedIn</a><a rel="me" href="https://www.instagram.com/guydebasto/">Instagram</a><a href="privacy.html">Privacy</a>
 </div></footer>
 
-<script>
-{
- const L=document.getElementById('line'),I=L.querySelector('.in'),Y=[...L.querySelectorAll('.y')],E=[...L.querySelectorAll('.y li')];
- L.classList.add('on');let q=0;
- const go=()=>{q=0;const m=innerHeight*.55,t=I.getBoundingClientRect().top,end=scrollY+innerHeight>=document.documentElement.scrollHeight-4;
-  L.style.setProperty('--p',end?I.offsetHeight:Math.max(0,m-t));
-  let n=0;Y.forEach((y,i)=>{if(y.getBoundingClientRect().top<=m)n=i});L.dataset.y=n;L.style.setProperty("--n",n);
-  E.forEach(e=>{const t=e.getBoundingClientRect().top;e.classList.toggle('hit',end||t<=m);t<innerHeight*.8&&e.classList.add('near')})};
- const ask=()=>{q||(q=requestAnimationFrame(go))};
- addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);go();
-}
-</script>
+<script src="timeline.js?v=1"></script>
 <script data-goatcounter="https://guydebasto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>

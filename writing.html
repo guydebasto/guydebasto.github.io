@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en-GB"><head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://guydebasto.goatcounter.com; font-src 'self'; connect-src https://guydebasto.goatcounter.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Work | Guy de Basto</title>
 <meta name="description" content="Guy de Basto’s essays for Woolf and his 32 articles for Roar News, King’s College London’s student paper.">
@@ -105,15 +107,6 @@
  <a rel="me" href="https://www.linkedin.com/in/guy-de-basto">LinkedIn</a><a rel="me" href="https://www.instagram.com/guydebasto/">Instagram</a><a href="privacy.html">Privacy</a>
 </div></footer>
 
-<script>
-{
- const fb=[...document.querySelectorAll('.filters button')],rows=[...document.querySelectorAll('.arch li[data-topic]')],c=document.getElementById('count');
- rows.forEach((r,i)=>r.style.viewTransitionName='a'+i);
- const show=f=>{let n=0;rows.forEach(r=>{const v=f==='all'||r.dataset.topic===f;r.hidden=!v;if(v)n++});c.textContent=n+(n===1?' article':' articles')};
- fb.forEach(b=>b.addEventListener('click',()=>{const go=()=>{fb.forEach(x=>x.setAttribute('aria-pressed',x===b));show(b.dataset.f)};document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches?document.startViewTransition(go):go();history.replaceState(null,'','#'+b.dataset.f)}));
- const h=location.hash.slice(1),b0=fb.find(b=>b.dataset.f===h);
- if(b0){fb.forEach(x=>x.setAttribute('aria-pressed',x===b0));show(h);if(performance.getEntriesByType('navigation')[0]?.type!=='back_forward')document.querySelector('.filters').scrollIntoView()}else show('all');
-}
-</script>
+<script src="filter.js?v=1"></script>
 <script data-goatcounter="https://guydebasto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>

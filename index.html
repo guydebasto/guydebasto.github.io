@@ -2,6 +2,8 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://guydebasto.goatcounter.com; font-src 'self'; connect-src https://guydebasto.goatcounter.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Guy de Basto | Politics student and writer, King’s College London</title>
 <meta name="description" content="Guy de Basto: writing on the issues that matter most. Politics student at King’s College London, Roar News reporter and Director of Operations of the King’s Union.">
@@ -80,7 +82,7 @@ main p{max-width:34em}
 @media(min-width:760px){.top.home{justify-content:flex-start}body:has(.w) header.top.home,.hx .n,.hx .h{padding-left:max(clamp(20px,4vw,51px),calc((100vw - 1180px)/2 + 51px))!important}.hx{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}.hx .n{display:flex;flex-direction:column;justify-content:space-between;padding-top:84px;padding-bottom:16px}.hx h1{font-size:min(14.8vw,14rem)}.hx .ph{height:max(100%,min(56vh,480px));aspect-ratio:auto}.hx .pw{position:relative;min-height:min(56vh,480px)}.hx .pw .ph{position:absolute;inset:0;height:100%}.hx .h{grid-column:1/3}.hx .c{grid-template-columns:1fr 1fr}.hx .h{padding-right:max(clamp(20px,4vw,51px),calc((100vw - 1180px)/2 + 51px))}}
 @media print{.hx .n,.hx .h{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 </style>
-<script>try{sessionStorage.seen||(document.documentElement.classList.add('cur'),sessionStorage.seen=1)}catch(e){}</script>
+<script src="intro.js?v=1"></script>
 </head>
 <body>
 <a class="skip" href="#work">Skip to my work</a>
@@ -170,10 +172,7 @@ main p{max-width:34em}
 <p style="margin:16px 0 0">I also write for <a href="https://roarnews.co.uk/author/guy-de-basto/">Roar News</a> and <a href="https://kcuskingsway.substack.com/">Kingsway</a>, the King’s Union magazine</p></div></section>
 <footer><span>© 2026 Guy de Basto, London. Updated December 2026.</span><a href="#">Back to top</a><a rel="me" href="https://www.linkedin.com/in/guy-de-basto">LinkedIn</a><a rel="me" href="https://www.instagram.com/guydebasto/">Instagram</a><a href="privacy.html">Privacy</a></footer>
 <script src="chart.js?v=9"></script>
-<script>
-{const c=document.getElementById('copy');
- c&&c.addEventListener('click',()=>{Promise.resolve().then(()=>navigator.clipboard.writeText(c.dataset.addr)).then(()=>{c.textContent='Copied';setTimeout(()=>c.textContent='Copy address',2000)}).catch(()=>{c.textContent='Copying is blocked here, please select the address'})});}
-</script>
+<script src="copy.js?v=1"></script>
 <script data-goatcounter="https://guydebasto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
