@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Timeline | Guy de Basto</title>
+<meta name="description" content="Guy de Basto’s timeline from 2025 to 2027: King’s College London, the King’s Union, Roar News, Woolf and the University of North Carolina.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Cdefs%3E%3Cpattern%20id='s'%20width='16'%20height='16'%20patternUnits='userSpaceOnUse'%20patternTransform='rotate%2835%29'%3E%3Crect%20width='8'%20height='16'%20fill='%231f8a52'/%3E%3Crect%20x='8'%20width='8'%20height='16'%20fill='%232b47a8'/%3E%3C/pattern%3E%3C/defs%3E%3Crect%20width='64'%20height='64'%20fill='url%28%23s%29'/%3E%3Crect%20x='6'%20y='6'%20width='52'%20height='52'%20rx='6'%20fill='%23fff'/%3E%3Ctext%20x='32'%20y='51'%20text-anchor='middle'%20font-family='Georgia,serif'%20font-weight='700'%20font-size='48'%20fill='%230e1a33'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css?v=27">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1a33" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
+<link rel="canonical" href="https://guydebasto.github.io/timeline.html">
+<meta property="og:title" content="Timeline | Guy de Basto">
+<meta property="og:description" content="Guy de Basto’s timeline from 2025 to 2027: King’s College London, the King’s Union, Roar News, Woolf and the University of North Carolina.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guydebasto.github.io/timeline.html">
+<meta property="og:image" content="https://guydebasto.github.io/og.jpg">
+<meta property="og:image:alt" content="Guy de Basto smiling in front of library shelves, beside his name">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+.top{max-width:1180px;box-sizing:border-box;padding:20px max(4vw,20px)}
+.th h1{font:600 clamp(4rem,14.5vw,11.9rem)/.86 var(--serif);letter-spacing:-.045em;font-variation-settings:"opsz" 72;margin:clamp(8px,2vw,24px) 0 0 -.03em}
+.th p{max-width:34em;margin:0}.th .go{margin:4px 0 0;justify-content:flex-start}
+.wide{height:clamp(14px,1.8vw,24px);margin:clamp(20px,3vw,40px) 0 32px;background:repeating-linear-gradient(-55deg,var(--g) 0 22px,var(--b) 22px 44px);view-transition-name:tie}
+.line{--bg:var(--paper);--fg:var(--ink);--mut:var(--soft);--lk:var(--link);background:var(--bg);color:var(--fg);margin-top:clamp(40px,5vw,64px)}
+.line .in{position:relative}
+.y{scroll-margin-top:24px;padding:clamp(40px,6vw,80px) 0;margin-left:44px}
+.y h2{font:600 clamp(4.5rem,20vw,7rem)/.9 var(--serif);letter-spacing:-.05em;font-variant-numeric:lining-nums;margin:0 0 24px}
+.y ol{list-style:none;margin:0;padding:0}
+.y li{position:relative;padding:0 0 clamp(44px,6vw,76px)}.y li:last-child{padding-bottom:0}
+.y h3{font:500 clamp(1.6rem,3.2vw,2.5rem)/1.08 var(--serif);letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+.y p{margin:0;color:var(--mut);max-width:32em}.y .d{font:500 1rem/1.4 var(--sans);margin:0 0 6px;color:var(--fg)}
+.y a{color:var(--lk)}.y li>a{display:inline-flex;align-items:center;min-height:44px;font:500 1rem var(--sans)}.y a:focus-visible{outline-color:var(--lk)}
+.y img{display:block;width:min(100%,420px);height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 25%;margin:0 0 20px}
+.spine{position:absolute;top:0;bottom:0;left:max(4vw,20px);width:18px;overflow:clip}
+.spine i{position:absolute;inset:0;background:repeating-linear-gradient(-55deg,var(--g) 0 22px,var(--b) 22px 44px);box-shadow:0 0 0 2px #fff}
+.y li::before{content:"";position:absolute;right:calc(100% + 6px);top:.6rem;width:20px;height:8px;background:repeating-linear-gradient(-55deg,var(--g) 0 8px,var(--b) 8px 16px);outline:1px solid #fff}
+.roll{display:none}
+/* with scripts: the page changes colour by year and the last digit rolls */
+.on{transition:background-color .7s ease,color .7s ease}.on .y p,.on .y h3,.on .y a{transition:color .7s ease}
+.on[data-y="1"]{--bg:var(--navy);--fg:#fff;--mut:#c6cfdf;--lk:#8fe0b2}
+.on[data-y="2"]{--bg:var(--endb);--fg:#fff;--mut:#fff;--lk:#fff}
+.on[data-y="2"] .spine i,.on[data-y="2"] .y li::before{--g:#fff}
+.on .spine i{clip-path:inset(0 0 calc(100% - var(--p,0)*1px) 0)}
+.on .y li::before{transform:scaleX(0);transform-origin:0 50%;transition:transform .45s cubic-bezier(.2,.7,.2,1)}.on .y li.hit::before{transform:none}
+.on .roll{display:flex;font:600 1em/1.3 var(--serif);letter-spacing:-.05em;font-variant-numeric:lining-nums tabular-nums;position:sticky}
+.roll b{font-weight:inherit;display:block;height:1.3em;overflow:clip;padding-right:.06em}.roll b span{display:block;height:1.3em;transition:transform .8s cubic-bezier(.6,0,.15,1)}
+.on[data-y="1"] .roll b span{transform:translateY(-100%)}.on[data-y="2"] .roll b span{transform:translateY(-200%)}
+@media(min-width:900px){
+ .on .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+ .on .roll{grid-row:1/4;font-size:clamp(8rem,14.6vw,12rem);top:calc(50vh - .65em);height:1.3em;margin:calc(22vh - .15em) 0}
+ .on .y{grid-column:2;margin-left:64px;min-height:88vh}.on .spine{left:calc(max(4vw,20px) + (100% - 2*max(4vw,20px))*5/11)}
+ .on .y h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .on .y:first-of-type{padding-top:22vh}.on .y:last-of-type{padding-bottom:22vh}
+ .y li::before{width:34px;right:calc(100% + 12px)}
+}
+@media(max-width:899px){.on .roll{display:none}}
+@media(prefers-reduced-motion:reduce){.on *,.on{transition:none!important}}
+@media print{.on .spine i{clip-path:none}.on .roll{display:none}.on .y h2{position:static;width:auto;height:auto;clip-path:none}}
+body footer{box-sizing:border-box;width:auto;max-width:1180px;margin-top:0;border-top:0}
+</style>
+</head>
+<body>
+<header class="top">
+ <a class="me" href="./">Guy de Basto</a>
+ <nav aria-label="Site"><a href="./">Home</a><a href="writing.html">Work</a><a href="timeline.html" aria-current="page">Timeline</a><a href="./#about">About</a><a href="./#contact">Contact</a></nav>
+</header>
+
+<main id="main">
+<div class="w th"><h1>Timeline</h1></div><div class="wide" aria-hidden="true"></div>
+<div class="w th"><p>I lived in the Cayman Islands for six years, then went to school at Eton. This starts when I got to King’s.</p><p class="go"><a href="#y2025">2025</a><a href="#y2026">2026</a><a href="#y2027">2027</a></p></div>
+<div class="line" id="line"><div class="w in"><div class="spine" aria-hidden="true"><i></i></div><div class="roll" aria-hidden="true">202<b><span>5</span><span>6</span><span>7</span></b></div>
+<section class="y" id="y2025" aria-labelledby="h2025"><h2 id="h2025">2025</h2><ol>
+<li><h3>Started at King’s College London</h3><p>Liberal Arts, majoring in Politics.</p><a href="https://www.kcl.ac.uk/study/undergraduate/courses/liberal-arts-ba">More info<span class="vh"> about Started at King’s College London</span></a></li>
+<li><img src="img/arch.jpg" width="560" height="700" loading="lazy" alt="Guy in a suit and his green and blue striped tie, smiling, under a stone archway in London"><h3>Treasurer, King’s Union</h3><p>I helped found KCL’s debating society and took it through ratification in its first year.</p><a href="https://kingsunion.org.uk">More info<span class="vh"> about Treasurer, King’s Union</span></a></li>
+<li><h3>Writer and editor, Woolf</h3><p>I’ve written three essays for King’s liberal arts magazine and was one of its editors for Issue 5.</p><a href="https://woolfmagazine.wordpress.com/">More info<span class="vh"> about Writer and editor, Woolf</span></a></li>
+</ol></section>
+<section class="y" id="y2026" aria-labelledby="h2026"><h2 id="h2026">2026</h2><ol>
+<li><h3>Reporter, Roar News</h3><p>32 pieces this year, on King’s, London and sport.</p><a href="writing.html">Read them</a></li>
+<li><h3>Founding editor, The Common</h3><p>A guide to accommodation for UK students.</p><a href="https://thecommonuk.org">More info<span class="vh"> about Founding editor, The Common</span></a></li>
+<li><h3>Spectrum Editor, King’s Think Tank</h3><p>I edit student policy writing on energy and the environment.</p><a href="https://kingsthinktankspectrum.wordpress.com/">More info<span class="vh"> about Spectrum Editor, King’s Think Tank</span></a></li>
+<li><p class="d">5 September</p><h3>Dover Castle says goodbye</h3><p>My Roar News piece with Niamh Cunningham on a student pub closing.</p><a href="https://roarnews.co.uk/2026/dover-castle-says-goodbye/">Read it</a></li>
+<li><img src="img/kick-sm.jpg" width="900" height="675" loading="lazy" style="object-position:50% 60%" alt="Guy in a red Regents jersey kicking the ball from a teammate’s hold on a muddy pitch"><h3>Strong safety and kicker, KCL Regents</h3><p>King’s American football team, usually in the rain.</p><a href="./#about">About me</a></li>
+<li><p class="d">September</p><h3>Editor-in-Chief, Vanguard</h3><p>KCL’s military history magazine, launched this month.</p></li>
+<li><h3>Director of Operations, King’s Union</h3><p>I run finance, growth and marketing, after a term as Chief of Staff. In November I chaired the debate on whether the West should rearm.</p><a href="https://kingsunion.org.uk">More info<span class="vh"> about Director of Operations, King’s Union</span></a></li>
+</ol></section>
+<section class="y" id="y2027" aria-labelledby="h2027"><h2 id="h2027">2027</h2><ol>
+<li><p class="d">From January</p><h3>University of North Carolina</h3><p>A semester abroad.</p><a href="https://www.unc.edu/">More info<span class="vh"> about University of North Carolina</span></a></li>
+<li><p class="d">Mid June to early September</p><h3>Free for a policy research internship</h3><p>I’ll be in the UK.</p><a href="mailto:guydebasto@gmail.com">Email me</a></li>
+</ol></section>
+</div></div>
+</main>
+<footer><div class="wrap">
+ <span>© 2026 Guy de Basto, London. Updated December 2026.</span>
+ <a href="privacy.html">Privacy</a>
+</div></footer>
+
+<script>
+{
+ const L=document.getElementById('line'),I=L.querySelector('.in'),Y=[...L.querySelectorAll('.y')],E=[...L.querySelectorAll('.y li')];
+ L.classList.add('on');let q=0;
+ const go=()=>{q=0;const m=innerHeight*.55,t=I.getBoundingClientRect().top,end=scrollY+innerHeight>=document.documentElement.scrollHeight-4;
+  L.style.setProperty('--p',end?I.offsetHeight:Math.max(0,m-t));
+  let n=0;Y.forEach((y,i)=>{if(y.getBoundingClientRect().top<=m)n=i});L.dataset.y=n;
+  E.forEach(e=>e.classList.toggle('hit',end||e.getBoundingClientRect().top<=m))};
+ const ask=()=>{q||(q=requestAnimationFrame(go))};
+ addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);go();
+}
+</script>
+<script data-goatcounter="https://guydebasto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
