@@ -271,3 +271,5 @@ body:has(main>.band-n:first-child) footer{box-sizing:border-box;width:auto;max-w
 @media(max-width:600px){.gcar .num{font-size:26vw}.gcar .num.long{font-size:23vw}}
 .band-n p{max-width:none}.band-n .note{max-width:36em}
 .home a:focus-visible{outline-color:currentColor}
+.band-n>.w{position:relative}.ctl{justify-content:space-between;margin-top:20px}.ctl button{display:grid;place-items:center;width:48px;height:48px;color:#fff}.ctl button:hover:not(:disabled){color:#ffd23f}.ctl button:disabled{opacity:.35}
+@media(min-width:1180px){.ctl{justify-content:center;margin-top:12px}.ctl button{position:absolute;top:clamp(300px,30vw,420px);height:72px}.ctl #prev{left:1px}.ctl #next{right:1px}}

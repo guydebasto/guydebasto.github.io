@@ -34,7 +34,7 @@ const car=document.getElementById('car'),items=[...car.children],prev=document.g
 const fit=()=>{car.style.height=items[Math.max(at,0)].firstElementChild.offsetHeight+'px'};
 const mark=()=>{const i=Math.max(0,Math.min(items.length-1,Math.round(car.scrollLeft/car.clientWidth)));if(i===at)return;at=i;count.textContent=`Graph ${i+1} of ${items.length}`;prev.disabled=!i;next.disabled=i===items.length-1;items.forEach((l,j)=>l.inert=j!==i);fit()};
 const go=i=>car.scrollTo({left:i*car.clientWidth,behavior:still?'auto':'smooth'});
-document.getElementById('ctl').hidden=false;prev.addEventListener('click',()=>go(at-1));next.addEventListener('click',()=>go(at+1));
+document.getElementById('ctl').hidden=false;const tap=d=>()=>{go(at+d);if(innerWidth<1180)document.getElementById('graphs').scrollIntoView({behavior:still?'auto':'smooth'})};prev.addEventListener('click',tap(-1));next.addEventListener('click',tap(1));
 car.addEventListener('scroll',mark,{passive:true});car.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(Math.max(0,Math.min(items.length-1,at+d)))}});
 let cw=car.clientWidth;new ResizeObserver(()=>{if(car.clientWidth!==cw){cw=car.clientWidth;car.scrollLeft=at*cw}fit()}).observe(items[0].firstElementChild);items.forEach(l=>new ResizeObserver(fit).observe(l.firstElementChild));
 mark();
