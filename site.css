@@ -23,12 +23,15 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--link);outline-offse
 .skip{position:absolute;left:12px;top:-12rem;background:var(--ink);color:var(--paper);padding:8px 12px;z-index:5}
 .skip:focus{top:12px}
 
-/* top line */
-.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;max-width:1080px;margin:0 auto;padding:24px max(5vw,20px)}
-.top .me{color:var(--ink);text-decoration:none;font-weight:600;font-size:1rem}
-.top nav{display:flex;gap:24px;font-size:1rem}
-.top nav a{color:var(--ink);text-decoration:none}
-.top nav a:hover,.top nav a[aria-current]{text-decoration-color:var(--g);text-decoration-thickness:2px}
+/* site bar: the same on every page */
+.top{background:#2b47a8;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:0 max(clamp(20px,4vw,51px),calc((100vw - 1180px)/2 + 51px));print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.top a:focus-visible{outline-color:#fff}
+.top .me{font-weight:600}
+.top nav{display:flex;flex-wrap:wrap;column-gap:clamp(12px,4vw,28px)}
+.top nav a{background:linear-gradient(#fff,#fff) 0 calc(100% - 8px)/0 2px no-repeat}
+.top nav a:hover,.top nav a[aria-current]{background-size:100% 2px}
+@media(max-width:600px){.top{justify-content:center;min-height:56px}.top .me{display:none}}
 
 /* page column */
 main>section{margin:0 auto;padding:0 max(5vw,20px)}
@@ -82,9 +85,6 @@ footer{margin:clamp(80px,11vw,130px) auto 0;padding:24px max(5vw,20px) 40px;bord
 
 @media(max-width:600px){
  body{font-size:1.125rem}
- .top{padding:16px 20px}
- .top .me{display:none}
- .top{justify-content:center}
 }
 
 /* writing archive page */
@@ -127,11 +127,8 @@ h2{text-wrap:balance}
 }
 
 /* the tie, carried through: titles and nav links take the stripe as their underline on hover */
-.top nav a{display:inline-flex;align-items:center;min-height:44px;padding:0}
-.top nav a:hover,.top nav a[aria-current]{text-decoration:none;background:repeating-linear-gradient(90deg,var(--g) 0 8px,var(--b) 8px 16px) 0 calc(100% - 8px)/100% 2px no-repeat}
 .feat h3 a,.essays h3 a{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:repeating-linear-gradient(90deg,var(--g) 0 8px,var(--b) 8px 16px) 0 100%/100% 3px no-repeat;padding-bottom:2px}
 .feat h3 a:hover,.essays h3 a:hover,.feat h3 a:focus-visible,.essays h3 a:focus-visible{text-decoration:none;background-size:100% 6px}
-.top.home{justify-content:flex-end}
 
 /* interface text in Archivo, reading text in Newsreader */
 .top,.intro small,.go,.feat .fmeta,.writing .meta,.small,footer,.count,.filters,.arch .meta,.essays .meta{font-family:var(--sans)}
@@ -184,13 +181,10 @@ h2{font-weight:480;letter-spacing:-.018em;font-variation-settings:"opsz" 72}
 /* motion: quiet, on interaction only */
 a,.copy,.filters button{transition:color .2s ease,text-decoration-color .2s ease,text-decoration-thickness .2s ease,opacity .2s ease}
 .feat h3 a,.essays h3 a,.top nav a{transition:background-size .35s cubic-bezier(.2,.7,.2,1)}
-.top nav a{background-size:0 2px!important}
-.top nav a:hover,.top nav a[aria-current]{background-size:100% 2px!important}
 .writing li>a h3,.arch a h3,.tl b a{transition:text-decoration-color .25s ease}
 @view-transition{navigation:auto}
 ::view-transition-old(root),::view-transition-new(root){animation-timing-function:ease-out}
 @media(prefers-reduced-motion:reduce){*,::view-transition-old(root),::view-transition-new(root){transition:none!important;animation:none!important}}
-.top nav a{background-image:repeating-linear-gradient(90deg,var(--g) 0 8px,var(--b) 8px 16px);background-position:0 calc(100% - 8px);background-repeat:no-repeat}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
 /* bigger photo: a slightly wider column and more of it for the portrait */
 main>section,.page-head{max-width:760px}
@@ -212,9 +206,7 @@ main p,.work dd{max-width:36em}
 .tl ul li{border-bottom:0}
 #policy,#debate{margin-top:clamp(48px,6vw,64px)}
 footer{align-items:center}
-body:not(:has(.np,.w)) .top{box-sizing:content-box;max-width:760px}
 @media(max-width:600px){.side{float:none;display:block;width:100%;margin:0 0 16px;aspect-ratio:4/3;object-fit:cover;object-position:50% 25%}}
-.top nav{flex-wrap:wrap;column-gap:clamp(12px,5vw,24px)}.top nav a{flex:none}
 h1{overflow-wrap:anywhere}
 cite{font-style:normal}
 .tl .y{padding-top:18px}
@@ -245,7 +237,7 @@ cite{font-style:normal}
 .src{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between;font:400 .9375rem/1.45 var(--sans);color:#c6cfdf}
 .again{font:500 .9375rem var(--sans);color:#8fe0b2;background:none;border:0;padding:0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 @media(prefers-reduced-motion:reduce){.play polyline,.play .v{animation:none!important;stroke-dasharray:none}}
-body .w,body:has(.w) header.top,body main>.sec,body:has(.w) footer{padding-left:clamp(20px,4vw,51px)!important;padding-right:clamp(20px,4vw,51px)!important}
+body .w,body main>.sec,body:has(.w) footer{padding-left:clamp(20px,4vw,51px)!important;padding-right:clamp(20px,4vw,51px)!important}
 main>.band-n:first-child::before{content:"";display:block;height:clamp(14px,1.8vw,24px);background:repeating-linear-gradient(-55deg,var(--g) 0 22px,var(--b) 22px 44px)}
 @media(min-width:900px){main:has(>.band-n:first-child)>section{margin-left:calc(max(0px,(100% - 1180px)/2) + clamp(20px,4vw,51px));padding-left:0}}
 body:has(main>.band-n:first-child) footer{box-sizing:border-box;width:auto;max-width:1180px}
@@ -270,7 +262,6 @@ body:has(main>.band-n:first-child) footer{box-sizing:border-box;width:auto;max-w
 .gcar .num{margin-left:0;font-size:clamp(4.2rem,13.6vw,10.9rem)}.gcar .num.long{font-size:clamp(4rem,12vw,9.6rem)}
 @media(max-width:600px){.gcar .num{font-size:26vw}.gcar .num.long{font-size:23vw}}
 .band-n p{max-width:none}.band-n .note{max-width:36em}
-.home a:focus-visible{outline-color:currentColor}
 .band-n>.w{position:relative}.ctl{justify-content:space-between;margin-top:20px}.ctl button{display:grid;place-items:center;width:48px;height:48px;color:#fff}.ctl button:hover:not([aria-disabled=true]){color:#ffd23f}.ctl button[aria-disabled=true]{opacity:.35}
 @media(min-width:1180px){.ctl{justify-content:center;margin-top:12px}.ctl button{position:absolute;top:clamp(300px,30vw,420px);height:72px}.ctl #prev{left:1px}.ctl #next{right:1px}}
 .essays h3{line-height:1.35}
@@ -281,3 +272,16 @@ body:has(main>.band-n:first-child) footer{box-sizing:border-box;width:auto;max-w
 .ilist{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:0 24px;font:500 1rem var(--sans)}.essays .ilist li{border:0;padding:0}.ilist a{display:inline-flex;align-items:center;min-height:44px}
 .meta .own,.interests{color:var(--soft)}
 .gcar>li{scroll-margin-top:170px}main p a{overflow-wrap:anywhere}
+/* graphs: headline beside the chart on wide screens, chart straight after it on narrow ones, so it shows without scrolling */
+#graphs>.w{padding-top:clamp(28px,3vw,48px)}
+.gtop{margin-bottom:16px}
+.gcar .finding{font-size:clamp(1.6rem,2.7vw,2.3rem);line-height:1.08}
+.gcar .num,.gcar .num.long{font-size:clamp(3.4rem,5.2vw,4.6rem)}
+.gcar .chart{margin-top:16px}
+@media(min-width:900px){
+ .gcar>li>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);grid-template-rows:auto 1fr;column-gap:40px}
+ .gcar>li>div>*{grid-column:1/-1}
+ .gcar .finding,.gcar .chart+.note{grid-column:1}
+ .gcar .chart{grid-area:1/2/3/3;margin:0}
+ .gcar .num,.gcar .num.long{font-size:min(5.2vw,3.9rem)}
+}
