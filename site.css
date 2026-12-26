@@ -24,7 +24,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--link);outline-offse
 .skip:focus{top:12px}
 
 /* site bar: the same on every page */
-.top{background:#2b47a8;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:0 max(clamp(20px,4vw,51px),calc((100vw - 1180px)/2 + 51px));print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.top{background:#2b47a8;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:0 max(clamp(20px,4vw,51px),calc((100% - 1180px)/2 + 51px));print-color-adjust:exact;-webkit-print-color-adjust:exact}
 .top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 .top a:focus-visible{outline-color:#fff}
 .top .me{font-weight:600}
