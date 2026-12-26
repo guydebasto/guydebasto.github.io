@@ -53,7 +53,7 @@ main>.sec{box-sizing:border-box;padding:0 max(4vw,20px);padding-top:clamp(64px,8
 .jobs h3 a{color:var(--ink);text-decoration:none}.jobs h3 a:hover{text-decoration:underline;text-decoration-color:var(--g)}
 .jobs p{margin:0;color:var(--soft)}
 .me2{display:grid;gap:32px 48px;align-items:start}
-.pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pics img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 100%}
+.pics img{display:block;width:80%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 100%}.pics img+img{position:relative;width:60%;margin:-8% 0 0 auto;outline:8px solid var(--paper)}
 .end{background:var(--endb);color:#fff;margin-top:clamp(72px,9vw,128px)}
 .end .w{padding-top:clamp(56px,7vw,96px);padding-bottom:clamp(56px,7vw,96px)}
 .end h2{margin:0 0 12px}
@@ -64,7 +64,7 @@ main>.sec{box-sizing:border-box;padding:0 max(4vw,20px);padding-top:clamp(64px,8
 footer{width:auto;max-width:1180px;box-sizing:border-box;margin:0 auto;border:0;padding:16px max(4vw,20px)}
 main p{max-width:34em}
 .jobs p a,.end p a{display:inline-flex;align-items:center;min-height:44px}
-@media(min-width:760px){.pieces a{grid-template-columns:3fr 2fr;align-items:baseline}.jobs{grid-template-columns:1fr 1fr}.me2{grid-template-columns:2fr 3fr}.pics{grid-template-columns:1fr}}
+@media(min-width:760px){.pieces a{grid-template-columns:3fr 2fr;align-items:baseline}.jobs{grid-template-columns:1fr 1fr}.me2{grid-template-columns:2fr 3fr}}
 @media(max-width:600px){.big{white-space:normal;font-size:27vw}}
 /* opening: tie stripes cover the page, then slide off along their own angle. First visit in a session only, off under reduced motion */
 @media(prefers-reduced-motion:no-preference){
